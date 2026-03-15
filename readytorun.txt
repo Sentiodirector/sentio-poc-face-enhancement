@@ -1,0 +1,2 @@
+source /apps/anaconda3/etc/profile.d/conda.sh
+conda activate sentio_env
