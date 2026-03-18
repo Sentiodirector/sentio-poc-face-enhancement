@@ -59,5 +59,6 @@ The system follows a strict 4-stage pipeline:
 - Demonstrates improved structural clarity
 - Included in HTML report for visual comparison
 
----
+## Demo Video
+https://drive.google.com/file/d/1Yre-w7lrsW9pTEuauPmfVwiSbCuEgL8O/view?usp=drive_link
 
