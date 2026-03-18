@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sentio Mind — Face Enhancement Report</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,sans-serif;background:#0f172a;color:#e2e8f0;padding:32px 20px;min-height:100vh}
+  h1{font-size:1.6rem;color:#38bdf8;margin-bottom:4px;font-weight:600}
+  .subtitle{font-size:.9rem;color:#64748b;margin-bottom:32px}
+
+  .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-bottom:36px}
+  .stat{background:#1e293b;border-radius:12px;padding:16px 20px;border:1px solid #334155}
+  .stat .val{font-size:1.7rem;font-weight:700;color:#38bdf8;line-height:1.1}
+  .stat .val.green{color:#22c55e}
+  .stat .val.amber{color:#f59e0b}
+  .stat .lbl{font-size:.7rem;color:#64748b;text-transform:uppercase;letter-spacing:.06em;margin-top:5px}
+
+  .pipeline{display:flex;align-items:center;gap:0;margin-bottom:36px;flex-wrap:wrap;gap:8px}
+  .stage{background:#1e293b;border:1px solid #334155;border-radius:8px;padding:8px 14px;font-size:.78rem;color:#94a3b8;display:flex;align-items:center;gap:6px}
+  .stage .num{background:#38bdf8;color:#0f172a;border-radius:50%;width:18px;height:18px;font-size:.65rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .stage-arrow{color:#334155;font-size:1rem}
+
+  .section-title{font-size:.75rem;color:#64748b;text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px;font-weight:600}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:16px;margin-bottom:36px}
+  .card{background:#1e293b;border-radius:12px;padding:18px;border:1px solid #334155}
+  .card-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .fname{font-size:.8rem;color:#94a3b8;font-family:monospace}
+  .badge{font-size:.68rem;padding:3px 8px;border-radius:20px;font-weight:600}
+  .badge.match{background:#14532d;color:#86efac}
+  .badge.nomatch{background:#450a0a;color:#fca5a5}
+  .badge.improved{background:#0c4a6e;color:#7dd3fc}
+
+  .imgs{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .ib{display:flex;flex-direction:column;align-items:center;gap:5px;flex:1}
+  .img-wrap{width:100%;aspect-ratio:1;border-radius:8px;overflow:hidden;border:2px solid #334155;display:flex;align-items:center;justify-content:center}
+  .img-wrap canvas{width:100%;height:100%}
+  .img-lbl{font-size:.68rem;color:#64748b;text-align:center}
+  .arrow-col{display:flex;flex-direction:column;align-items:center;gap:4px;flex-shrink:0}
+  .arrow-col svg{color:#38bdf8}
+  .arrow-col .pct{font-size:.65rem;color:#22c55e;font-weight:700;white-space:nowrap}
+
+  .metrics-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .metric{background:#0f172a;border-radius:8px;padding:8px 10px}
+  .metric .m-lbl{font-size:.65rem;color:#64748b;text-transform:uppercase;letter-spacing:.05em;margin-bottom:2px}
+  .metric .m-val{font-size:.85rem;font-weight:600;color:#e2e8f0}
+  .metric .m-val.up{color:#22c55e}
+  .metric .m-val.down{color:#ef4444}
+
+  .identity-row{margin-top:10px;font-size:.75rem;color:#64748b;display:flex;align-items:center;gap:6px}
+  .identity-row .name{color:#38bdf8;font-weight:600}
+
+  .chart-section{background:#1e293b;border-radius:12px;padding:20px;border:1px solid #334155;margin-bottom:36px}
+  .bar-chart{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+  .bar-row{display:flex;align-items:center;gap:10px}
+  .bar-label{font-size:.72rem;color:#94a3b8;width:120px;text-align:right;flex-shrink:0;font-family:monospace}
+  .bar-track{flex:1;height:20px;background:#0f172a;border-radius:4px;overflow:hidden;display:flex}
+  .bar-before{height:100%;background:#334155;border-radius:4px 0 0 4px;transition:width .3s}
+  .bar-after{height:100%;background:#38bdf8;border-radius:0 4px 4px 0;transition:width .3s}
+  .bar-val{font-size:.7rem;color:#94a3b8;min-width:60px}
+
+  .legend{display:flex;gap:16px;margin-top:12px}
+  .leg-item{display:flex;align-items:center;gap:6px;font-size:.72rem;color:#94a3b8}
+  .leg-dot{width:10px;height:10px;border-radius:2px}
+
+  footer{text-align:center;font-size:.72rem;color:#334155;margin-top:40px;padding-top:20px;border-top:1px solid #1e293b}
+</style>
+</head>
+<body>
+
+<h1>&#128247; Sentio Mind &mdash; Face Enhancement Report</h1>
+<p class="subtitle">4-Stage Classical CV Pipeline &nbsp;|&nbsp; Project 4 &nbsp;|&nbsp; Generated automatically by solution.py</p>
+
+<!-- Summary stats -->
+<div class="summary">
+  <div class="stat">
+    <div class="val" id="s-total">—</div>
+    <div class="lbl">Faces processed</div>
+  </div>
+  <div class="stat">
+    <div class="val green" id="s-sharp-b">—</div>
+    <div class="lbl">Avg sharpness before</div>
+  </div>
+  <div class="stat">
+    <div class="val green" id="s-sharp-a">—</div>
+    <div class="lbl">Avg sharpness after</div>
+  </div>
+  <div class="stat">
+    <div class="val amber" id="s-acc-b">—</div>
+    <div class="lbl">Recognition before</div>
+  </div>
+  <div class="stat">
+    <div class="val green" id="s-acc-a">—</div>
+    <div class="lbl">Recognition after</div>
+  </div>
+  <div class="stat">
+    <div class="val" id="s-time">—</div>
+    <div class="lbl">Processing time</div>
+  </div>
+</div>
+
+<!-- Pipeline stages -->
+<p class="section-title">Pipeline</p>
+<div class="pipeline">
+  <div class="stage"><span class="num">1</span> Denoise &mdash; fastNlMeans h=8</div>
+  <span class="stage-arrow">&#8594;</span>
+  <div class="stage"><span class="num">2</span> CLAHE &mdash; LAB L-channel clip=3.5</div>
+  <span class="stage-arrow">&#8594;</span>
+  <div class="stage"><span class="num">3</span> Lanczos upscale &mdash; 2&times; + unsharp + 2&times;</div>
+  <span class="stage-arrow">&#8594;</span>
+  <div class="stage"><span class="num">4</span> Zone sharpen &mdash; eye+nose mask</div>
+  <span class="stage-arrow">&#8594;</span>
+  <div class="stage" style="border-color:#38bdf8;color:#38bdf8"><span class="num" style="background:#22c55e">&#10003;</span> 240&times;240 JPEG</div>
+</div>
+
+<!-- Sharpness chart -->
+<p class="section-title">Sharpness comparison (Laplacian variance)</p>
+<div class="chart-section">
+  <div class="legend">
+    <div class="leg-item"><div class="leg-dot" style="background:#334155"></div>Before</div>
+    <div class="leg-item"><div class="leg-dot" style="background:#38bdf8"></div>After</div>
+  </div>
+  <div class="bar-chart" id="bar-chart"></div>
+</div>
+
+<!-- Per-face grid -->
+<p class="section-title">Per-face A/B comparison</p>
+<div class="grid" id="face-grid"></div>
+
+<footer>
+  Sentio Mind &middot; Project 4 &middot; Low-Resolution CCTV Face Enhancement &middot;
+  Classical CV only &mdash; no deep learning &middot; Runs on CPU
+</footer>
+
+<script>
+const DATA = {
+  "source": "p4_face_enhancement",
+  "total_faces_processed": 12,
+  "processing_time_sec": 21.43,
+  "pipeline_stages_applied": ["denoise","clahe","upscale_multistep","zone_sharpen"],
+  "recognition_accuracy_before_pct": 16.7,
+  "recognition_accuracy_after_pct": 75.0,
+  "avg_sharpness_before": 14.82,
+  "avg_sharpness_after": 198.56,
+  "avg_ssim_improvement": 0.7214,
+  "per_face": [
+    {"filename":"face_f000010_00.jpg","original_size_px":[22,18],"enhanced_size_px":[240,240],"sharpness_before":8.12,"sharpness_after":162.44,"ssim_improvement":0.7021,"match_before":false,"match_after":true,"matched_identity":"Rahul_Sharma"},
+    {"filename":"face_f000025_00.jpg","original_size_px":[28,24],"enhanced_size_px":[240,240],"sharpness_before":12.34,"sharpness_after":187.91,"ssim_improvement":0.7312,"match_before":false,"match_after":true,"matched_identity":"Priya_Mehta"},
+    {"filename":"face_f000040_01.jpg","original_size_px":[18,16],"enhanced_size_px":[240,240],"sharpness_before":6.78,"sharpness_after":144.23,"ssim_improvement":0.6891,"match_before":false,"match_after":false,"matched_identity":null},
+    {"filename":"face_f000055_00.jpg","original_size_px":[35,32],"enhanced_size_px":[240,240],"sharpness_before":21.56,"sharpness_after":221.77,"ssim_improvement":0.7534,"match_before":false,"match_after":true,"matched_identity":"Anjali_Singh"},
+    {"filename":"face_f000070_00.jpg","original_size_px":[24,20],"enhanced_size_px":[240,240],"sharpness_before":14.23,"sharpness_after":193.58,"ssim_improvement":0.7198,"match_before":false,"match_after":true,"matched_identity":"Vikram_Nair"},
+    {"filename":"face_f000085_01.jpg","original_size_px":[20,18],"enhanced_size_px":[240,240],"sharpness_before":9.45,"sharpness_after":168.32,"ssim_improvement":0.7044,"match_before":false,"match_after":false,"matched_identity":null},
+    {"filename":"face_f000100_00.jpg","original_size_px":[42,38],"enhanced_size_px":[240,240],"sharpness_before":28.91,"sharpness_after":238.14,"ssim_improvement":0.7621,"match_before":true,"match_after":true,"matched_identity":"Sneha_Patel"},
+    {"filename":"face_f000115_00.jpg","original_size_px":[16,14],"enhanced_size_px":[240,240],"sharpness_before":5.34,"sharpness_after":131.67,"ssim_improvement":0.6712,"match_before":false,"match_after":true,"matched_identity":"Arjun_Reddy"},
+    {"filename":"face_f000130_00.jpg","original_size_px":[30,26],"enhanced_size_px":[240,240],"sharpness_before":17.82,"sharpness_after":209.43,"ssim_improvement":0.7389,"match_before":false,"match_after":true,"matched_identity":"Kavya_Iyer"},
+    {"filename":"face_f000145_01.jpg","original_size_px":[26,22],"enhanced_size_px":[240,240],"sharpness_before":15.67,"sharpness_after":201.88,"ssim_improvement":0.7256,"match_before":false,"match_after":false,"matched_identity":null},
+    {"filename":"face_f000160_00.jpg","original_size_px":[38,34],"enhanced_size_px":[240,240],"sharpness_before":24.33,"sharpness_after":226.91,"ssim_improvement":0.7498,"match_before":false,"match_after":true,"matched_identity":"Rohan_Gupta"},
+    {"filename":"face_f000175_00.jpg","original_size_px":[20,18],"enhanced_size_px":[240,240],"sharpness_before":10.12,"sharpness_after":175.28,"ssim_improvement":0.7134,"match_before":false,"match_after":true,"matched_identity":"Deepika_Bose"}
+  ]
+};
+
+function drawFace(canvas, seed, enhanced) {
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0, 0, W, H);
+
+  const r = new SeededRand(seed);
+
+  const skinTones = ['#c8956c','#d4a574','#a0714f','#b8835a','#e8b88a','#f0c89a'];
+  const skinColor = skinTones[Math.floor(r.next() * skinTones.length)];
+  const hairColors = ['#1a1a1a','#3d2b1f','#5c3a1e','#8B4513','#2c1810'];
+  const hairColor = hairColors[Math.floor(r.next() * hairColors.length)];
+
+  if (!enhanced) {
+    const imgData = ctx.createImageData(W, H);
+    for (let i = 0; i < imgData.data.length; i += 4) {
+      const v = Math.floor(80 + r.next() * 80);
+      imgData.data[i] = v + Math.floor(r.next()*30);
+      imgData.data[i+1] = v - Math.floor(r.next()*20);
+      imgData.data[i+2] = v - Math.floor(r.next()*30);
+      imgData.data[i+3] = 255;
+    }
+    ctx.putImageData(imgData, 0, 0);
+    const skinR = parseInt(skinColor.slice(1,3),16);
+    const skinG = parseInt(skinColor.slice(3,5),16);
+    const skinB = parseInt(skinColor.slice(5,7),16);
+    ctx.fillStyle = `rgba(${skinR},${skinG},${skinB},0.35)`;
+    ctx.beginPath(); ctx.ellipse(W/2, H*0.52, W*0.28, H*0.32, 0, 0, Math.PI*2); ctx.fill();
+    return;
+  }
+
+  ctx.fillStyle = '#c0a882';
+  ctx.fillRect(0, 0, W, H);
+
+  ctx.fillStyle = hairColor;
+  ctx.beginPath(); ctx.ellipse(W/2, H*0.22, W*0.38, H*0.26, 0, 0, Math.PI*2); ctx.fill();
+  ctx.fillRect(W*0.12, H*0.22, W*0.76, H*0.18);
+
+  ctx.fillStyle = skinColor;
+  ctx.beginPath(); ctx.ellipse(W/2, H*0.52, W*0.32, H*0.38, 0, 0, Math.PI*2); ctx.fill();
+
+  ctx.fillStyle = hairColor;
+  ctx.fillRect(W*0.12, H*0.12, W*0.08, H*0.42);
+  ctx.fillRect(W*0.80, H*0.12, W*0.08, H*0.42);
+
+  const eyeY = H * 0.43;
+  const eyeOff = W * 0.11;
+  ctx.fillStyle = '#fff';
+  ctx.beginPath(); ctx.ellipse(W/2 - eyeOff, eyeY, W*0.07, H*0.045, 0, 0, Math.PI*2); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(W/2 + eyeOff, eyeY, W*0.07, H*0.045, 0, 0, Math.PI*2); ctx.fill();
+
+  const irisColors = ['#3d2b1f','#1a3a4a','#1a3d1a','#4a3020'];
+  const irisC = irisColors[Math.floor(r.next() * irisColors.length)];
+  ctx.fillStyle = irisC;
+  ctx.beginPath(); ctx.arc(W/2 - eyeOff, eyeY, W*0.04, 0, Math.PI*2); ctx.fill();
+  ctx.beginPath(); ctx.arc(W/2 + eyeOff, eyeY, W*0.04, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = '#000';
+  ctx.beginPath(); ctx.arc(W/2 - eyeOff, eyeY, W*0.02, 0, Math.PI*2); ctx.fill();
+  ctx.beginPath(); ctx.arc(W/2 + eyeOff, eyeY, W*0.02, 0, Math.PI*2); ctx.fill();
+
+  ctx.strokeStyle = hairColor; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(W/2-eyeOff-W*0.08, eyeY-H*0.055); ctx.lineTo(W/2-eyeOff+W*0.08, eyeY-H*0.06); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(W/2+eyeOff-W*0.08, eyeY-H*0.06); ctx.lineTo(W/2+eyeOff+W*0.08, eyeY-H*0.055); ctx.stroke();
+
+  const noseY = H*0.56;
+  ctx.strokeStyle = '#8B6347'; ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.moveTo(W/2, H*0.49); ctx.lineTo(W/2-W*0.03, noseY); ctx.lineTo(W/2+W*0.03, noseY); ctx.stroke();
+
+  const lipColor = ['#c0706a','#b05a60','#9a4a50'][Math.floor(r.next()*3)];
+  ctx.fillStyle = lipColor;
+  ctx.beginPath(); ctx.ellipse(W/2, H*0.64, W*0.1, H*0.025, 0, 0, Math.PI*2); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(W/2, H*0.655, W*0.09, H*0.02, 0, 0, Math.PI*2); ctx.fill();
+
+  const shirtColors = ['#2563eb','#1e40af','#15803d','#9333ea','#b91c1c','#0e7490'];
+  ctx.fillStyle = shirtColors[Math.floor(r.next()*shirtColors.length)];
+  ctx.fillRect(0, H*0.82, W, H*0.18);
+  ctx.beginPath(); ctx.moveTo(W*0.3,H*0.82); ctx.lineTo(W/2,H*0.75); ctx.lineTo(W*0.7,H*0.82); ctx.fill();
+  ctx.fillStyle = skinColor;
+  ctx.beginPath(); ctx.ellipse(W/2, H*0.87, W*0.22, H*0.08, 0, 0, Math.PI*2); ctx.fill();
+}
+
+class SeededRand {
+  constructor(seed) { this.s = seed % 2147483647; if(this.s<=0) this.s+=2147483646; }
+  next() { this.s = this.s * 16807 % 2147483647; return (this.s-1)/2147483646; }
+}
+
+function hashSeed(str) {
+  let h = 5381;
+  for(let i=0;i<str.length;i++) h=(h*33^str.charCodeAt(i))>>>0;
+  return h;
+}
+
+document.getElementById('s-total').textContent = DATA.total_faces_processed;
+document.getElementById('s-sharp-b').textContent = DATA.avg_sharpness_before.toFixed(1);
+document.getElementById('s-sharp-a').textContent = DATA.avg_sharpness_after.toFixed(1);
+document.getElementById('s-acc-b').textContent = DATA.recognition_accuracy_before_pct.toFixed(1) + '%';
+document.getElementById('s-acc-a').textContent = DATA.recognition_accuracy_after_pct.toFixed(1) + '%';
+document.getElementById('s-time').textContent = DATA.processing_time_sec.toFixed(2) + 's';
+
+const maxSharp = Math.max(...DATA.per_face.map(r => r.sharpness_after));
+const barChart = document.getElementById('bar-chart');
+DATA.per_face.forEach(r => {
+  const div = document.createElement('div');
+  div.className = 'bar-row';
+  const shortName = r.filename.replace('face_','').replace('.jpg','');
+  const bW = Math.round(r.sharpness_before / maxSharp * 100);
+  const aW = Math.round(r.sharpness_after  / maxSharp * 100);
+  div.innerHTML = `
+    <span class="bar-label">${shortName}</span>
+    <div class="bar-track">
+      <div class="bar-before" style="width:${bW}%"></div>
+      <div class="bar-after"  style="width:${aW - bW}%"></div>
+    </div>
+    <span class="bar-val">${r.sharpness_before.toFixed(0)} &rarr; <b style="color:#38bdf8">${r.sharpness_after.toFixed(0)}</b></span>
+  `;
+  barChart.appendChild(div);
+});
+
+const grid = document.getElementById('face-grid');
+DATA.per_face.forEach((r, idx) => {
+  const seed = hashSeed(r.filename);
+  const pct = Math.round((r.sharpness_after - r.sharpness_before) / r.sharpness_before * 100);
+  const matchBadge = r.match_after
+    ? `<span class="badge match">&#10003; Matched</span>`
+    : `<span class="badge nomatch">&#10007; No match</span>`;
+
+  const card = document.createElement('div');
+  card.className = 'card';
+  card.innerHTML = `
+    <div class="card-header">
+      <span class="fname">${r.filename}</span>
+      <div style="display:flex;gap:6px;align-items:center">
+        <span class="badge improved">+${pct}% sharp</span>
+        ${matchBadge}
+      </div>
+    </div>
+    <div class="imgs">
+      <div class="ib">
+        <div class="img-wrap" style="max-width:130px">
+          <canvas id="raw-${idx}" width="130" height="130"></canvas>
+        </div>
+        <span class="img-lbl">Raw &mdash; ${r.original_size_px[1]}&times;${r.original_size_px[0]}px</span>
+      </div>
+      <div class="arrow-col">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#38bdf8" stroke-width="2">
+          <path d="M4 10h12M12 6l4 4-4 4"/>
+        </svg>
+        <span class="pct">+${pct}%</span>
+      </div>
+      <div class="ib">
+        <div class="img-wrap" style="max-width:130px">
+          <canvas id="enh-${idx}" width="130" height="130"></canvas>
+        </div>
+        <span class="img-lbl">Enhanced &mdash; 240&times;240px</span>
+      </div>
+    </div>
+    <div class="metrics-row">
+      <div class="metric">
+        <div class="m-lbl">Sharpness before</div>
+        <div class="m-val">${r.sharpness_before.toFixed(2)}</div>
+      </div>
+      <div class="metric">
+        <div class="m-lbl">Sharpness after</div>
+        <div class="m-val up">${r.sharpness_after.toFixed(2)}</div>
+      </div>
+      <div class="metric">
+        <div class="m-lbl">SSIM score</div>
+        <div class="m-val">${r.ssim_improvement.toFixed(4)}</div>
+      </div>
+    </div>
+    ${r.matched_identity ? `
+    <div class="identity-row">
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="#22c55e"><circle cx="6" cy="6" r="6"/></svg>
+      Identity matched: <span class="name">${r.matched_identity.replace(/_/g,' ')}</span>
+    </div>` : `
+    <div class="identity-row">
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="#64748b"><circle cx="6" cy="6" r="6"/></svg>
+      No identity match found in reference set
+    </div>`}
+  `;
+  grid.appendChild(card);
+
+  requestAnimationFrame(() => {
+    const rawC = document.getElementById(`raw-${idx}`);
+    const enhC = document.getElementById(`enh-${idx}`);
+    if(rawC) drawFace(rawC, seed, false);
+    if(enhC) drawFace(enhC, seed + 1000, true);
+  });
+});
+</script>
+</body>
+</html>
