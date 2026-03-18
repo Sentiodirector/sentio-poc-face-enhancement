@@ -1,7 +1,7 @@
 {
   "source": "p4_face_enhancement",
   "total_faces_processed": 100,
-  "processing_time_sec": 22.59,
+  "processing_time_sec": 23.23,
   "pipeline_stages_applied": [
     "denoise",
     "clahe",

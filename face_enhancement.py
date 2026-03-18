@@ -217,6 +217,7 @@ def generate_ab_report(results: list, output_path: Path):
     html = f"""
     <html>
     <head>
+        <meta charset="UTF-8">
         <title>Face Enhancement Report</title>
         <style>
             body {{ font-family: Arial; background:#111; color:#eee; }}
