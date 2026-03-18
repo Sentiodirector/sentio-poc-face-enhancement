@@ -44,7 +44,11 @@ def stage1_denoise(img: np.ndarray) -> np.ndarray:
 # STAGE 2 — CLAHE
 # ---------------------------------------------------------------------------
 def stage2_clahe(img: np.ndarray) -> np.ndarray:
-
+    """
+    Convert to LAB. Apply CLAHE (clipLimit=3.5, tileGridSize=(4,4)) to L channel. Merge + convert back.
+    TODO: implement
+    """
+    # TODO
     lab = cv2.cvtColor(img, cv2.COLOR_BGR2LAB)
     l, a, b = cv2.split(lab)
 
@@ -53,20 +57,6 @@ def stage2_clahe(img: np.ndarray) -> np.ndarray:
 
     lab = cv2.merge((l, a, b))
     return cv2.cvtColor(lab, cv2.COLOR_LAB2BGR)
-# def stage2_clahe(img: np.ndarray) -> np.ndarray:
-#     """
-#     Convert to LAB. Apply CLAHE (clipLimit=3.5, tileGridSize=(4,4)) to L channel. Merge + convert back.
-#     TODO: implement
-#     """
-#     # TODO
-#     lab = cv2.cvtColor(img, cv2.COLOR_BGR2LAB)
-#     l, a, b = cv2.split(lab)
-
-#     clahe = cv2.createCLAHE(clipLimit=3.5, tileGridSize=(4,4))
-#     l = clahe.apply(l)
-
-#     lab = cv2.merge((l, a, b))
-#     return cv2.cvtColor(lab, cv2.COLOR_LAB2BGR)
 
 # ---------------------------------------------------------------------------
 # STAGE 3 — MULTI-STEP UPSCALE
@@ -87,7 +77,12 @@ def unsharp_mask(img: np.ndarray, sigma: float, strength: float) -> np.ndarray:
 
 
 def stage3_upscale(img: np.ndarray) -> np.ndarray:
-
+    """
+    If short side < 64px: 2× LANCZOS4 → unsharp(1.0, 1.6) → 2× LANCZOS4 → resize to TARGET_SIZE.
+    Otherwise: direct resize to TARGET_SIZE LANCZOS4.
+    TODO: implement
+    """
+    # TODO
     h, w = img.shape[:2]
 
     if min(h, w) < 64:
@@ -100,31 +95,21 @@ def stage3_upscale(img: np.ndarray) -> np.ndarray:
         img = cv2.resize(img, None, fx=2, fy=2, interpolation=cv2.INTER_LANCZOS4)
 
     return cv2.resize(img, TARGET_SIZE, interpolation=cv2.INTER_LANCZOS4)
-# def stage3_upscale(img: np.ndarray) -> np.ndarray:
-#     """
-#     If short side < 64px: 2× LANCZOS4 → unsharp(1.0, 1.6) → 2× LANCZOS4 → resize to TARGET_SIZE.
-#     Otherwise: direct resize to TARGET_SIZE LANCZOS4.
-#     TODO: implement
-#     """
-#     # TODO
-#     h, w = img.shape[:2]
-
-#     if min(h, w) < 64:
-
-#         img = cv2.resize(img, None, fx=2, fy=2, interpolation=cv2.INTER_LANCZOS4)
-
-#         img = unsharp_mask(img, sigma=1.0, strength=1.6)
-
-#         img = cv2.resize(img, None, fx=2, fy=2, interpolation=cv2.INTER_LANCZOS4)
-
-#     return cv2.resize(img, TARGET_SIZE, interpolation=cv2.INTER_LANCZOS4)
 
 
 # ---------------------------------------------------------------------------
 # STAGE 4 — ZONE SHARPENING
 # ---------------------------------------------------------------------------
 def stage4_zone_sharpen(img: np.ndarray) -> np.ndarray:
-
+    """
+    MediaPipe Face Mesh → locate eye + nose region → create mask.
+    Apply unsharp(0.8, 2.0) to eye+nose zone.
+    Apply unsharp(1.2, 1.3) to the rest.
+    Blend using the mask.
+    Fallback if no face found: unsharp(1.0, 1.5) uniformly.
+    TODO: implement
+    """
+    # TODO
     s = sharpness(img)
 
     # 🔥 adaptive sharpening
@@ -136,61 +121,6 @@ def stage4_zone_sharpen(img: np.ndarray) -> np.ndarray:
 
     else:
         return img
-# def stage4_zone_sharpen(img: np.ndarray) -> np.ndarray:
-#     """
-#     MediaPipe Face Mesh → locate eye + nose region → create mask.
-#     Apply unsharp(0.8, 2.0) to eye+nose zone.
-#     Apply unsharp(1.2, 1.3) to the rest.
-#     Blend using the mask.
-#     Fallback if no face found: unsharp(1.0, 1.5) uniformly.
-#     TODO: implement
-#     """
-#     # TODO
-
-#     import mediapipe as mp
-
-#     mp_face = mp.solutions.face_mesh
-
-
-#     with mp_face.FaceMesh(static_image_mode=True, max_num_faces=1) as face_mesh:
-
-#         rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
-#         results = face_mesh.process(rgb)
-
-#         if not results.multi_face_landmarks:
-#             return unsharp_mask(img, 1.0, 1.5)
-
-#         h, w = img.shape[:2]
-#         mask = np.zeros((h, w), dtype=np.uint8)
-
-#         landmarks = results.multi_face_landmarks[0].landmark
-
-#         # Eye + nose indices (MediaPipe)
-#         important_idx = [
-#             33, 133, 160, 159, 158, 157, 173,   # left eye
-#             362, 263, 387, 386, 385, 384, 398,  # right eye
-#             1, 2, 98, 327                       # nose
-#         ]
-
-#         pts = []
-#         for i in important_idx:
-#             x = int(landmarks[i].x * w)
-#             y = int(landmarks[i].y * h)
-#             pts.append([x, y])
-
-#         pts = np.array(pts, np.int32)
-#         cv2.fillConvexPoly(mask, pts, 255)
-
-#         mask = cv2.GaussianBlur(mask, (31,31), 0) / 255.0
-#         mask = np.expand_dims(mask, axis=-1)
-
-#         strong = unsharp_mask(img, 0.8, 1.4)
-#         mild   = unsharp_mask(img, 1.2, 1.1)
-
-#         output = strong * mask + mild * (1 - mask)
-
-#         return output.astype(np.uint8)
-
 # ---------------------------------------------------------------------------
 # FULL PIPELINE — do not change this function
 # ---------------------------------------------------------------------------
