@@ -1,0 +1,92 @@
+{
+    "summary": {
+        "total_faces": 10,
+        "avg_sharpness_before": 56.18811486226622,
+        "avg_sharpness_after": 2051.0113343608637,
+        "avg_ssim": 0.5845834072553696,
+        "recognition_accuracy_before": 0.8521620400906309,
+        "recognition_accuracy_after": 1.0
+    },
+    "per_image_metrics": [
+        {
+            "filename": "AARAV.png",
+            "sharpness_before": 49.56900455348813,
+            "sharpness_after": 2637.2516878858028,
+            "ssim": 0.5360915868493329,
+            "recognition_before": 0.8489458074200018,
+            "recognition_after": 1.0
+        },
+        {
+            "filename": "Anamika.png",
+            "sharpness_before": 33.40995487194554,
+            "sharpness_after": 1493.038113395785,
+            "ssim": 0.5923451553972124,
+            "recognition_before": 0.9624568878940841,
+            "recognition_after": 1.0
+        },
+        {
+            "filename": "Harshita.png",
+            "sharpness_before": 59.88534147332366,
+            "sharpness_after": 5084.207878688934,
+            "ssim": 0.5677581695965072,
+            "recognition_before": 0.8380843445840457,
+            "recognition_after": 1.0
+        },
+        {
+            "filename": "Jahanvi.png",
+            "sharpness_before": 82.86454084729222,
+            "sharpness_after": 2431.884771754437,
+            "ssim": 0.5585497198689189,
+            "recognition_before": 0.7241111868051704,
+            "recognition_after": 1.0
+        },
+        {
+            "filename": "Manav.png",
+            "sharpness_before": 39.69121913613928,
+            "sharpness_after": 3629.5169598331404,
+            "ssim": 0.44824992285601817,
+            "recognition_before": 0.9859325961449991,
+            "recognition_after": 1.0
+        },
+        {
+            "filename": "Mohini.png",
+            "sharpness_before": 68.34289657298129,
+            "sharpness_after": 370.09972108621486,
+            "ssim": 0.7073480267310286,
+            "recognition_before": 0.8706648686127971,
+            "recognition_after": 1.0
+        },
+        {
+            "filename": "Ranjhana.png",
+            "sharpness_before": 35.579319674304074,
+            "sharpness_after": 1200.715398748252,
+            "ssim": 0.611722668966676,
+            "recognition_before": 0.7065894930145414,
+            "recognition_after": 1.0
+        },
+        {
+            "filename": "Rohini.png",
+            "sharpness_before": 51.52952780230966,
+            "sharpness_after": 1672.812400527766,
+            "ssim": 0.48628643885541045,
+            "recognition_before": 0.9396206620319199,
+            "recognition_after": 1.0
+        },
+        {
+            "filename": "Sparshita.png",
+            "sharpness_before": 74.07476750947764,
+            "sharpness_after": 613.0485142638406,
+            "ssim": 0.8309284804597725,
+            "recognition_before": 0.6557775605709641,
+            "recognition_after": 1.0
+        },
+        {
+            "filename": "Sushmita.png",
+            "sharpness_before": 66.9345761814008,
+            "sharpness_after": 1377.537897424467,
+            "ssim": 0.5065539029728193,
+            "recognition_before": 0.9894369938277862,
+            "recognition_after": 1.0
+        }
+    ]
+}
