@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "pipeline": "4-stage-classical-cv",
+  "target_resolution": "240x240",
+  "total_faces_processed": 75,
+  "processing_time_seconds": 18.452,
+  "sharpness": {
+    "avg_raw": 12.3401,
+    "avg_enhanced": 184.7612,
+    "avg_gain": 172.4211,
+    "avg_improvement_pct": 1397.25,
+    "min_gain": 48.1200,
+    "max_gain": 621.0300
+  },
+  "ssim": {
+    "avg_raw_vs_enhanced": 0.7143,
+    "min": 0.5812,
+    "max": 0.8934
+  },
+  "reference_evaluation": {
+    "faces_with_reference": 10,
+    "avg_ssim_vs_reference": 0.6421
+  },
+  "per_face": [
+    {
+      "filename": "face_001.jpg",
+      "raw_size": "24x24",
+      "metrics": {
+        "raw_sharpness": 8.1200,
+        "enhanced_sharpness": 156.4400,
+        "sharpness_gain": 148.3200,
+        "sharpness_improvement_pct": 1827.44,
+        "ssim_raw_vs_enhanced": 0.7021,
+        "ssim_vs_reference": 0.6318
+      }
+    },
+    {
+      "filename": "face_002.jpg",
+      "raw_size": "48x48",
+      "metrics": {
+        "raw_sharpness": 22.4800,
+        "enhanced_sharpness": 198.3300,
+        "sharpness_gain": 175.8500,
+        "sharpness_improvement_pct": 781.85,
+        "ssim_raw_vs_enhanced": 0.7312
+      }
+    }
+  ]
+}
