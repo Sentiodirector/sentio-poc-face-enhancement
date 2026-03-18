@@ -1,18 +1,18 @@
 {
   "source": "p4_face_enhancement",
   "total_faces_processed": 100,
-  "processing_time_sec": 30.75,
+  "processing_time_sec": 22.59,
   "pipeline_stages_applied": [
     "denoise",
     "clahe",
     "upscale_multistep",
     "zone_sharpen"
   ],
-  "recognition_accuracy_before_pct": 60.0,
-  "recognition_accuracy_after_pct": 39.0,
+  "recognition_accuracy_before_pct": 81.0,
+  "recognition_accuracy_after_pct": 83.0,
   "avg_sharpness_before": 143.35,
-  "avg_sharpness_after": 173.38,
-  "avg_ssim_improvement": 0.6685,
+  "avg_sharpness_after": 94.88,
+  "avg_ssim_improvement": 0.7352,
   "per_face": [
     {
       "filename": "face_0.jpg",
@@ -25,11 +25,11 @@
         240
       ],
       "sharpness_before": 130.59,
-      "sharpness_after": 102.8,
-      "ssim_improvement": 0.6122,
+      "sharpness_after": 70.51,
+      "ssim_improvement": 0.6896,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_1.jpg",
@@ -42,8 +42,8 @@
         240
       ],
       "sharpness_before": 265.64,
-      "sharpness_after": 478.91,
-      "ssim_improvement": 0.7466,
+      "sharpness_after": 162.38,
+      "ssim_improvement": 0.8264,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Harshita"
@@ -59,11 +59,11 @@
         240
       ],
       "sharpness_before": 125.39,
-      "sharpness_after": 96.19,
-      "ssim_improvement": 0.6167,
+      "sharpness_after": 66.92,
+      "ssim_improvement": 0.6879,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Ranjhana"
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_11.jpg",
@@ -76,8 +76,8 @@
         240
       ],
       "sharpness_before": 137.69,
-      "sharpness_after": 178.36,
-      "ssim_improvement": 0.6542,
+      "sharpness_after": 118.71,
+      "ssim_improvement": 0.7123,
       "match_before": true,
       "match_after": true,
       "matched_identity": "AARAV"
@@ -93,11 +93,11 @@
         240
       ],
       "sharpness_before": 73.32,
-      "sharpness_after": 68.09,
-      "ssim_improvement": 0.6425,
+      "sharpness_after": 49.51,
+      "ssim_improvement": 0.7074,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Mohini"
     },
     {
       "filename": "face_13.jpg",
@@ -110,11 +110,11 @@
         240
       ],
       "sharpness_before": 249.0,
-      "sharpness_after": 233.9,
-      "ssim_improvement": 0.7026,
+      "sharpness_after": 153.96,
+      "ssim_improvement": 0.77,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Mohini"
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_14.jpg",
@@ -127,8 +127,8 @@
         240
       ],
       "sharpness_before": 105.19,
-      "sharpness_after": 87.4,
-      "ssim_improvement": 0.6914,
+      "sharpness_after": 61.88,
+      "ssim_improvement": 0.7444,
       "match_before": true,
       "match_after": false,
       "matched_identity": null
@@ -144,11 +144,11 @@
         240
       ],
       "sharpness_before": 83.09,
-      "sharpness_after": 74.78,
-      "ssim_improvement": 0.6392,
+      "sharpness_after": 50.63,
+      "ssim_improvement": 0.712,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_16.jpg",
@@ -161,9 +161,9 @@
         240
       ],
       "sharpness_before": 223.49,
-      "sharpness_after": 200.14,
-      "ssim_improvement": 0.6933,
-      "match_before": false,
+      "sharpness_after": 134.99,
+      "ssim_improvement": 0.7617,
+      "match_before": true,
       "match_after": false,
       "matched_identity": null
     },
@@ -178,8 +178,8 @@
         240
       ],
       "sharpness_before": 96.24,
-      "sharpness_after": 93.58,
-      "ssim_improvement": 0.7079,
+      "sharpness_after": 69.54,
+      "ssim_improvement": 0.7561,
       "match_before": false,
       "match_after": false,
       "matched_identity": null
@@ -195,9 +195,9 @@
         240
       ],
       "sharpness_before": 254.22,
-      "sharpness_after": 512.33,
-      "ssim_improvement": 0.7507,
-      "match_before": false,
+      "sharpness_after": 173.24,
+      "ssim_improvement": 0.826,
+      "match_before": true,
       "match_after": false,
       "matched_identity": null
     },
@@ -212,11 +212,11 @@
         240
       ],
       "sharpness_before": 125.15,
-      "sharpness_after": 98.28,
-      "ssim_improvement": 0.6117,
+      "sharpness_after": 68.02,
+      "ssim_improvement": 0.6875,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Ranjhana"
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_2.jpg",
@@ -229,8 +229,8 @@
         240
       ],
       "sharpness_before": 142.34,
-      "sharpness_after": 184.94,
-      "ssim_improvement": 0.6597,
+      "sharpness_after": 121.98,
+      "ssim_improvement": 0.7202,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Anamika"
@@ -246,11 +246,11 @@
         240
       ],
       "sharpness_before": 136.99,
-      "sharpness_after": 181.99,
-      "ssim_improvement": 0.6548,
+      "sharpness_after": 119.65,
+      "ssim_improvement": 0.7148,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Anamika"
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_21.jpg",
@@ -263,8 +263,8 @@
         240
       ],
       "sharpness_before": 68.89,
-      "sharpness_after": 61.73,
-      "ssim_improvement": 0.658,
+      "sharpness_after": 44.9,
+      "ssim_improvement": 0.7172,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -280,11 +280,11 @@
         240
       ],
       "sharpness_before": 201.07,
-      "sharpness_after": 320.1,
-      "ssim_improvement": 0.6581,
+      "sharpness_after": 167.93,
+      "ssim_improvement": 0.7316,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Mohini"
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_23.jpg",
@@ -297,11 +297,11 @@
         240
       ],
       "sharpness_before": 214.4,
-      "sharpness_after": 193.77,
-      "ssim_improvement": 0.6967,
+      "sharpness_after": 131.96,
+      "ssim_improvement": 0.7627,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_24.jpg",
@@ -314,11 +314,11 @@
         240
       ],
       "sharpness_before": 82.93,
-      "sharpness_after": 73.55,
-      "ssim_improvement": 0.6385,
+      "sharpness_after": 50.59,
+      "ssim_improvement": 0.7097,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_25.jpg",
@@ -331,11 +331,11 @@
         240
       ],
       "sharpness_before": 98.31,
-      "sharpness_after": 82.2,
-      "ssim_improvement": 0.6933,
+      "sharpness_after": 57.58,
+      "ssim_improvement": 0.7462,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Ranjhana"
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_26.jpg",
@@ -348,8 +348,8 @@
         240
       ],
       "sharpness_before": 250.91,
-      "sharpness_after": 506.07,
-      "ssim_improvement": 0.7506,
+      "sharpness_after": 169.79,
+      "ssim_improvement": 0.8266,
       "match_before": false,
       "match_after": false,
       "matched_identity": null
@@ -365,11 +365,11 @@
         240
       ],
       "sharpness_before": 124.4,
-      "sharpness_after": 96.74,
-      "ssim_improvement": 0.6119,
+      "sharpness_after": 66.96,
+      "ssim_improvement": 0.6878,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Ranjhana"
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_28.jpg",
@@ -382,11 +382,11 @@
         240
       ],
       "sharpness_before": 136.67,
-      "sharpness_after": 179.75,
-      "ssim_improvement": 0.6559,
+      "sharpness_after": 118.85,
+      "ssim_improvement": 0.7155,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Anamika"
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_29.jpg",
@@ -399,8 +399,8 @@
         240
       ],
       "sharpness_before": 200.76,
-      "sharpness_after": 326.76,
-      "ssim_improvement": 0.6567,
+      "sharpness_after": 173.81,
+      "ssim_improvement": 0.7289,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Mohini"
@@ -416,11 +416,11 @@
         240
       ],
       "sharpness_before": 63.7,
-      "sharpness_after": 65.56,
-      "ssim_improvement": 0.6338,
-      "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "sharpness_after": 48.86,
+      "ssim_improvement": 0.697,
+      "match_before": true,
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_30.jpg",
@@ -433,9 +433,9 @@
         240
       ],
       "sharpness_before": 212.79,
-      "sharpness_after": 189.72,
-      "ssim_improvement": 0.6973,
-      "match_before": false,
+      "sharpness_after": 132.04,
+      "ssim_improvement": 0.7615,
+      "match_before": true,
       "match_after": false,
       "matched_identity": null
     },
@@ -450,11 +450,11 @@
         240
       ],
       "sharpness_before": 68.79,
-      "sharpness_after": 63.4,
-      "ssim_improvement": 0.6587,
+      "sharpness_after": 44.49,
+      "ssim_improvement": 0.7203,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_32.jpg",
@@ -467,8 +467,8 @@
         240
       ],
       "sharpness_before": 88.79,
-      "sharpness_after": 92.91,
-      "ssim_improvement": 0.7049,
+      "sharpness_after": 66.39,
+      "ssim_improvement": 0.7618,
       "match_before": false,
       "match_after": false,
       "matched_identity": null
@@ -484,11 +484,11 @@
         240
       ],
       "sharpness_before": 83.08,
-      "sharpness_after": 76.32,
-      "ssim_improvement": 0.6348,
+      "sharpness_after": 50.44,
+      "ssim_improvement": 0.7134,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_34.jpg",
@@ -501,8 +501,8 @@
         240
       ],
       "sharpness_before": 95.75,
-      "sharpness_after": 64.89,
-      "ssim_improvement": 0.6874,
+      "sharpness_after": 45.69,
+      "ssim_improvement": 0.7406,
       "match_before": false,
       "match_after": false,
       "matched_identity": null
@@ -518,8 +518,8 @@
         240
       ],
       "sharpness_before": 251.25,
-      "sharpness_after": 502.21,
-      "ssim_improvement": 0.7511,
+      "sharpness_after": 171.48,
+      "ssim_improvement": 0.8261,
       "match_before": false,
       "match_after": false,
       "matched_identity": null
@@ -535,11 +535,11 @@
         240
       ],
       "sharpness_before": 122.91,
-      "sharpness_after": 98.5,
-      "ssim_improvement": 0.6151,
+      "sharpness_after": 69.44,
+      "ssim_improvement": 0.6884,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Ranjhana"
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_37.jpg",
@@ -552,11 +552,11 @@
         240
       ],
       "sharpness_before": 137.38,
-      "sharpness_after": 180.31,
-      "ssim_improvement": 0.6559,
+      "sharpness_after": 119.38,
+      "ssim_improvement": 0.7175,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Anamika"
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_38.jpg",
@@ -569,11 +569,11 @@
         240
       ],
       "sharpness_before": 204.05,
-      "sharpness_after": 326.49,
-      "ssim_improvement": 0.6572,
+      "sharpness_after": 174.76,
+      "ssim_improvement": 0.7321,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Mohini"
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_39.jpg",
@@ -586,11 +586,11 @@
         240
       ],
       "sharpness_before": 80.77,
-      "sharpness_after": 72.78,
-      "ssim_improvement": 0.6408,
+      "sharpness_after": 49.96,
+      "ssim_improvement": 0.7102,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_4.jpg",
@@ -603,11 +603,11 @@
         240
       ],
       "sharpness_before": 247.41,
-      "sharpness_after": 233.23,
-      "ssim_improvement": 0.7084,
+      "sharpness_after": 156.38,
+      "ssim_improvement": 0.7746,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Mohini"
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_40.jpg",
@@ -620,8 +620,8 @@
         240
       ],
       "sharpness_before": 70.11,
-      "sharpness_after": 71.74,
-      "ssim_improvement": 0.644,
+      "sharpness_after": 49.23,
+      "ssim_improvement": 0.7149,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -637,11 +637,11 @@
         240
       ],
       "sharpness_before": 81.69,
-      "sharpness_after": 54.27,
-      "ssim_improvement": 0.6935,
+      "sharpness_after": 42.47,
+      "ssim_improvement": 0.7438,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Rohini"
     },
     {
       "filename": "face_42.jpg",
@@ -654,11 +654,11 @@
         240
       ],
       "sharpness_before": 205.64,
-      "sharpness_after": 187.15,
-      "ssim_improvement": 0.7016,
+      "sharpness_after": 127.0,
+      "ssim_improvement": 0.7617,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_43.jpg",
@@ -671,11 +671,11 @@
         240
       ],
       "sharpness_before": 121.62,
-      "sharpness_after": 98.02,
-      "ssim_improvement": 0.6127,
+      "sharpness_after": 67.87,
+      "ssim_improvement": 0.6874,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Ranjhana"
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_44.jpg",
@@ -688,11 +688,11 @@
         240
       ],
       "sharpness_before": 238.37,
-      "sharpness_after": 488.01,
-      "ssim_improvement": 0.743,
-      "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "sharpness_after": 163.52,
+      "ssim_improvement": 0.8212,
+      "match_before": true,
+      "match_after": true,
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_45.jpg",
@@ -705,11 +705,11 @@
         240
       ],
       "sharpness_before": 138.75,
-      "sharpness_after": 180.35,
-      "ssim_improvement": 0.6563,
+      "sharpness_after": 120.27,
+      "ssim_improvement": 0.715,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Anamika"
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_46.jpg",
@@ -722,8 +722,8 @@
         240
       ],
       "sharpness_before": 73.81,
-      "sharpness_after": 57.38,
-      "ssim_improvement": 0.7075,
+      "sharpness_after": 42.95,
+      "ssim_improvement": 0.7624,
       "match_before": false,
       "match_after": false,
       "matched_identity": null
@@ -739,11 +739,11 @@
         240
       ],
       "sharpness_before": 208.59,
-      "sharpness_after": 343.99,
-      "ssim_improvement": 0.6563,
+      "sharpness_after": 175.0,
+      "ssim_improvement": 0.7299,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Mohini"
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_48.jpg",
@@ -756,8 +756,8 @@
         240
       ],
       "sharpness_before": 80.92,
-      "sharpness_after": 77.45,
-      "ssim_improvement": 0.6449,
+      "sharpness_after": 54.67,
+      "ssim_improvement": 0.7049,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -773,11 +773,11 @@
         240
       ],
       "sharpness_before": 80.69,
-      "sharpness_after": 74.29,
-      "ssim_improvement": 0.6371,
+      "sharpness_after": 49.78,
+      "ssim_improvement": 0.7042,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_5.jpg",
@@ -790,11 +790,11 @@
         240
       ],
       "sharpness_before": 85.53,
-      "sharpness_after": 75.48,
-      "ssim_improvement": 0.6508,
+      "sharpness_after": 51.88,
+      "ssim_improvement": 0.7194,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_50.jpg",
@@ -807,11 +807,11 @@
         240
       ],
       "sharpness_before": 86.72,
-      "sharpness_after": 88.94,
-      "ssim_improvement": 0.705,
+      "sharpness_after": 64.06,
+      "ssim_improvement": 0.762,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Jahanvi"
     },
     {
       "filename": "face_51.jpg",
@@ -824,11 +824,11 @@
         240
       ],
       "sharpness_before": 82.31,
-      "sharpness_after": 126.88,
-      "ssim_improvement": 0.6287,
+      "sharpness_after": 84.83,
+      "ssim_improvement": 0.6966,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_52.jpg",
@@ -841,11 +841,11 @@
         240
       ],
       "sharpness_before": 163.17,
-      "sharpness_after": 126.27,
-      "ssim_improvement": 0.6519,
+      "sharpness_after": 86.64,
+      "ssim_improvement": 0.7129,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_53.jpg",
@@ -858,11 +858,11 @@
         240
       ],
       "sharpness_before": 125.58,
-      "sharpness_after": 105.69,
-      "ssim_improvement": 0.6051,
+      "sharpness_after": 69.18,
+      "ssim_improvement": 0.6891,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_54.jpg",
@@ -875,8 +875,8 @@
         240
       ],
       "sharpness_before": 231.62,
-      "sharpness_after": 450.73,
-      "ssim_improvement": 0.7268,
+      "sharpness_after": 161.28,
+      "ssim_improvement": 0.8051,
       "match_before": true,
       "match_after": true,
       "matched_identity": "AARAV"
@@ -892,11 +892,11 @@
         240
       ],
       "sharpness_before": 144.26,
-      "sharpness_after": 197.56,
-      "ssim_improvement": 0.6479,
+      "sharpness_after": 127.26,
+      "ssim_improvement": 0.7107,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Anamika"
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_56.jpg",
@@ -909,11 +909,11 @@
         240
       ],
       "sharpness_before": 216.53,
-      "sharpness_after": 360.79,
-      "ssim_improvement": 0.6491,
-      "match_before": false,
+      "sharpness_after": 183.39,
+      "ssim_improvement": 0.7325,
+      "match_before": true,
       "match_after": true,
-      "matched_identity": "Mohini"
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_57.jpg",
@@ -926,8 +926,8 @@
         240
       ],
       "sharpness_before": 91.39,
-      "sharpness_after": 86.98,
-      "ssim_improvement": 0.6395,
+      "sharpness_after": 60.65,
+      "ssim_improvement": 0.7015,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -943,11 +943,11 @@
         240
       ],
       "sharpness_before": 79.94,
-      "sharpness_after": 68.82,
-      "ssim_improvement": 0.629,
+      "sharpness_after": 48.85,
+      "ssim_improvement": 0.6969,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Rohini"
     },
     {
       "filename": "face_59.jpg",
@@ -960,11 +960,11 @@
         240
       ],
       "sharpness_before": 219.04,
-      "sharpness_after": 206.24,
-      "ssim_improvement": 0.6929,
+      "sharpness_after": 138.32,
+      "ssim_improvement": 0.7592,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Jahanvi"
     },
     {
       "filename": "face_6.jpg",
@@ -977,11 +977,11 @@
         240
       ],
       "sharpness_before": 107.63,
-      "sharpness_after": 67.45,
-      "ssim_improvement": 0.6908,
+      "sharpness_after": 52.84,
+      "ssim_improvement": 0.7426,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_60.jpg",
@@ -994,8 +994,8 @@
         240
       ],
       "sharpness_before": 93.88,
-      "sharpness_after": 98.28,
-      "ssim_improvement": 0.6918,
+      "sharpness_after": 69.02,
+      "ssim_improvement": 0.7501,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -1011,9 +1011,9 @@
         240
       ],
       "sharpness_before": 83.53,
-      "sharpness_after": 74.0,
-      "ssim_improvement": 0.7572,
-      "match_before": false,
+      "sharpness_after": 49.73,
+      "ssim_improvement": 0.809,
+      "match_before": true,
       "match_after": false,
       "matched_identity": null
     },
@@ -1028,11 +1028,11 @@
         240
       ],
       "sharpness_before": 125.24,
-      "sharpness_after": 104.03,
-      "ssim_improvement": 0.6085,
+      "sharpness_after": 69.44,
+      "ssim_improvement": 0.6865,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_63.jpg",
@@ -1045,11 +1045,11 @@
         240
       ],
       "sharpness_before": 280.1,
-      "sharpness_after": 470.12,
-      "ssim_improvement": 0.7328,
-      "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "sharpness_after": 162.47,
+      "ssim_improvement": 0.813,
+      "match_before": true,
+      "match_after": true,
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_64.jpg",
@@ -1062,11 +1062,11 @@
         240
       ],
       "sharpness_before": 144.01,
-      "sharpness_after": 195.07,
-      "ssim_improvement": 0.6492,
+      "sharpness_after": 127.82,
+      "ssim_improvement": 0.7104,
       "match_before": true,
       "match_after": true,
-      "matched_identity": "Anamika"
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_65.jpg",
@@ -1079,11 +1079,11 @@
         240
       ],
       "sharpness_before": 216.8,
-      "sharpness_after": 366.82,
-      "ssim_improvement": 0.6492,
-      "match_before": false,
+      "sharpness_after": 186.29,
+      "ssim_improvement": 0.7316,
+      "match_before": true,
       "match_after": true,
-      "matched_identity": "Mohini"
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_66.jpg",
@@ -1096,11 +1096,11 @@
         240
       ],
       "sharpness_before": 207.5,
-      "sharpness_after": 188.71,
-      "ssim_improvement": 0.691,
-      "match_before": false,
+      "sharpness_after": 128.29,
+      "ssim_improvement": 0.7588,
+      "match_before": true,
       "match_after": true,
-      "matched_identity": "Ranjhana"
+      "matched_identity": "Manav"
     },
     {
       "filename": "face_67.jpg",
@@ -1113,11 +1113,11 @@
         240
       ],
       "sharpness_before": 79.21,
-      "sharpness_after": 69.11,
-      "ssim_improvement": 0.6287,
+      "sharpness_after": 48.79,
+      "ssim_improvement": 0.699,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Rohini"
     },
     {
       "filename": "face_68.jpg",
@@ -1130,11 +1130,11 @@
         240
       ],
       "sharpness_before": 88.52,
-      "sharpness_after": 90.31,
-      "ssim_improvement": 0.6891,
-      "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "sharpness_after": 63.58,
+      "ssim_improvement": 0.7521,
+      "match_before": true,
+      "match_after": true,
+      "matched_identity": "Mohini"
     },
     {
       "filename": "face_69.jpg",
@@ -1147,9 +1147,9 @@
         240
       ],
       "sharpness_before": 82.99,
-      "sharpness_after": 73.04,
-      "ssim_improvement": 0.7546,
-      "match_before": false,
+      "sharpness_after": 49.81,
+      "ssim_improvement": 0.8075,
+      "match_before": true,
       "match_after": false,
       "matched_identity": null
     },
@@ -1164,8 +1164,8 @@
         240
       ],
       "sharpness_before": 105.55,
-      "sharpness_after": 93.01,
-      "ssim_improvement": 0.6912,
+      "sharpness_after": 63.05,
+      "ssim_improvement": 0.7506,
       "match_before": true,
       "match_after": false,
       "matched_identity": null
@@ -1181,9 +1181,9 @@
         240
       ],
       "sharpness_before": 116.8,
-      "sharpness_after": 81.98,
-      "ssim_improvement": 0.6062,
-      "match_before": false,
+      "sharpness_after": 55.42,
+      "ssim_improvement": 0.6735,
+      "match_before": true,
       "match_after": false,
       "matched_identity": null
     },
@@ -1198,8 +1198,8 @@
         240
       ],
       "sharpness_before": 89.39,
-      "sharpness_after": 92.64,
-      "ssim_improvement": 0.6335,
+      "sharpness_after": 62.43,
+      "ssim_improvement": 0.7007,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -1215,11 +1215,11 @@
         240
       ],
       "sharpness_before": 59.32,
-      "sharpness_after": 44.81,
-      "ssim_improvement": 0.6789,
+      "sharpness_after": 32.13,
+      "ssim_improvement": 0.7393,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_73.jpg",
@@ -1232,11 +1232,11 @@
         240
       ],
       "sharpness_before": 316.08,
-      "sharpness_after": 462.51,
-      "ssim_improvement": 0.7409,
-      "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "sharpness_after": 165.77,
+      "ssim_improvement": 0.8151,
+      "match_before": true,
+      "match_after": true,
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_74.jpg",
@@ -1249,11 +1249,11 @@
         240
       ],
       "sharpness_before": 125.16,
-      "sharpness_after": 104.15,
-      "ssim_improvement": 0.6098,
+      "sharpness_after": 69.62,
+      "ssim_improvement": 0.6876,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_75.jpg",
@@ -1266,11 +1266,11 @@
         240
       ],
       "sharpness_before": 73.38,
-      "sharpness_after": 57.11,
-      "ssim_improvement": 0.6864,
+      "sharpness_after": 40.24,
+      "ssim_improvement": 0.7434,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Jahanvi"
     },
     {
       "filename": "face_76.jpg",
@@ -1283,11 +1283,11 @@
         240
       ],
       "sharpness_before": 143.57,
-      "sharpness_after": 190.18,
-      "ssim_improvement": 0.6472,
+      "sharpness_after": 123.31,
+      "ssim_improvement": 0.7103,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_77.jpg",
@@ -1300,9 +1300,9 @@
         240
       ],
       "sharpness_before": 218.3,
-      "sharpness_after": 368.05,
-      "ssim_improvement": 0.6497,
-      "match_before": false,
+      "sharpness_after": 187.17,
+      "ssim_improvement": 0.7323,
+      "match_before": true,
       "match_after": true,
       "matched_identity": "Mohini"
     },
@@ -1317,8 +1317,8 @@
         240
       ],
       "sharpness_before": 205.0,
-      "sharpness_after": 203.75,
-      "ssim_improvement": 0.6918,
+      "sharpness_after": 131.77,
+      "ssim_improvement": 0.7614,
       "match_before": false,
       "match_after": false,
       "matched_identity": null
@@ -1334,11 +1334,11 @@
         240
       ],
       "sharpness_before": 79.17,
-      "sharpness_after": 69.8,
-      "ssim_improvement": 0.6271,
+      "sharpness_after": 49.04,
+      "ssim_improvement": 0.6976,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Rohini"
     },
     {
       "filename": "face_8.jpg",
@@ -1351,11 +1351,11 @@
         240
       ],
       "sharpness_before": 218.2,
-      "sharpness_after": 200.32,
-      "ssim_improvement": 0.6965,
+      "sharpness_after": 138.27,
+      "ssim_improvement": 0.7579,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Jahanvi"
     },
     {
       "filename": "face_80.jpg",
@@ -1368,11 +1368,11 @@
         240
       ],
       "sharpness_before": 77.79,
-      "sharpness_after": 77.92,
-      "ssim_improvement": 0.6354,
+      "sharpness_after": 51.69,
+      "ssim_improvement": 0.7027,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_81.jpg",
@@ -1385,11 +1385,11 @@
         240
       ],
       "sharpness_before": 87.7,
-      "sharpness_after": 88.9,
-      "ssim_improvement": 0.6842,
-      "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "sharpness_after": 64.2,
+      "ssim_improvement": 0.7415,
+      "match_before": true,
+      "match_after": true,
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_82.jpg",
@@ -1402,9 +1402,9 @@
         240
       ],
       "sharpness_before": 117.19,
-      "sharpness_after": 82.38,
-      "ssim_improvement": 0.6045,
-      "match_before": false,
+      "sharpness_after": 55.76,
+      "ssim_improvement": 0.6722,
+      "match_before": true,
       "match_after": false,
       "matched_identity": null
     },
@@ -1419,8 +1419,8 @@
         240
       ],
       "sharpness_before": 121.66,
-      "sharpness_after": 99.51,
-      "ssim_improvement": 0.6931,
+      "sharpness_after": 69.85,
+      "ssim_improvement": 0.746,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -1436,11 +1436,11 @@
         240
       ],
       "sharpness_before": 163.82,
-      "sharpness_after": 132.9,
-      "ssim_improvement": 0.6628,
+      "sharpness_after": 91.3,
+      "ssim_improvement": 0.7155,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_85.jpg",
@@ -1453,11 +1453,11 @@
         240
       ],
       "sharpness_before": 125.71,
-      "sharpness_after": 106.46,
-      "ssim_improvement": 0.6047,
+      "sharpness_after": 69.48,
+      "ssim_improvement": 0.6864,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_86.jpg",
@@ -1470,11 +1470,11 @@
         240
       ],
       "sharpness_before": 311.84,
-      "sharpness_after": 470.06,
-      "ssim_improvement": 0.7505,
+      "sharpness_after": 166.47,
+      "ssim_improvement": 0.8226,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_87.jpg",
@@ -1487,8 +1487,8 @@
         240
       ],
       "sharpness_before": 143.75,
-      "sharpness_after": 194.38,
-      "ssim_improvement": 0.6461,
+      "sharpness_after": 123.17,
+      "ssim_improvement": 0.7111,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Anamika"
@@ -1504,8 +1504,8 @@
         240
       ],
       "sharpness_before": 74.49,
-      "sharpness_after": 66.73,
-      "ssim_improvement": 0.6654,
+      "sharpness_after": 46.63,
+      "ssim_improvement": 0.7282,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -1521,11 +1521,11 @@
         240
       ],
       "sharpness_before": 196.32,
-      "sharpness_after": 185.37,
-      "ssim_improvement": 0.6958,
-      "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "sharpness_after": 127.84,
+      "ssim_improvement": 0.7634,
+      "match_before": true,
+      "match_after": true,
+      "matched_identity": "Jahanvi"
     },
     {
       "filename": "face_9.jpg",
@@ -1538,11 +1538,11 @@
         240
       ],
       "sharpness_before": 252.13,
-      "sharpness_after": 503.07,
-      "ssim_improvement": 0.752,
+      "sharpness_after": 167.94,
+      "ssim_improvement": 0.8297,
       "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "AARAV"
     },
     {
       "filename": "face_90.jpg",
@@ -1555,11 +1555,11 @@
         240
       ],
       "sharpness_before": 221.25,
-      "sharpness_after": 372.99,
-      "ssim_improvement": 0.649,
-      "match_before": false,
-      "match_after": false,
-      "matched_identity": null
+      "sharpness_after": 120.02,
+      "ssim_improvement": 0.745,
+      "match_before": true,
+      "match_after": true,
+      "matched_identity": "Mohini"
     },
     {
       "filename": "face_91.jpg",
@@ -1572,11 +1572,11 @@
         240
       ],
       "sharpness_before": 87.63,
-      "sharpness_after": 90.74,
-      "ssim_improvement": 0.6843,
-      "match_before": false,
+      "sharpness_after": 63.59,
+      "ssim_improvement": 0.7409,
+      "match_before": true,
       "match_after": true,
-      "matched_identity": "Ranjhana"
+      "matched_identity": "Manav"
     },
     {
       "filename": "face_92.jpg",
@@ -1589,11 +1589,11 @@
         240
       ],
       "sharpness_before": 78.78,
-      "sharpness_after": 70.32,
-      "ssim_improvement": 0.6282,
+      "sharpness_after": 48.6,
+      "ssim_improvement": 0.6979,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Ranjhana"
     },
     {
       "filename": "face_93.jpg",
@@ -1606,8 +1606,8 @@
         240
       ],
       "sharpness_before": 117.62,
-      "sharpness_after": 82.54,
-      "ssim_improvement": 0.6072,
+      "sharpness_after": 56.86,
+      "ssim_improvement": 0.6716,
       "match_before": true,
       "match_after": false,
       "matched_identity": null
@@ -1623,8 +1623,8 @@
         240
       ],
       "sharpness_before": 123.31,
-      "sharpness_after": 100.67,
-      "ssim_improvement": 0.6938,
+      "sharpness_after": 70.58,
+      "ssim_improvement": 0.7465,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -1640,11 +1640,11 @@
         240
       ],
       "sharpness_before": 125.76,
-      "sharpness_after": 102.56,
-      "ssim_improvement": 0.6065,
+      "sharpness_after": 67.07,
+      "ssim_improvement": 0.6868,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Anamika"
     },
     {
       "filename": "face_96.jpg",
@@ -1657,11 +1657,11 @@
         240
       ],
       "sharpness_before": 358.11,
-      "sharpness_after": 492.56,
-      "ssim_improvement": 0.7588,
+      "sharpness_after": 179.05,
+      "ssim_improvement": 0.8299,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "Harshita"
     },
     {
       "filename": "face_97.jpg",
@@ -1674,9 +1674,9 @@
         240
       ],
       "sharpness_before": 61.5,
-      "sharpness_after": 59.16,
-      "ssim_improvement": 0.6415,
-      "match_before": false,
+      "sharpness_after": 42.5,
+      "ssim_improvement": 0.7044,
+      "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
     },
@@ -1691,8 +1691,8 @@
         240
       ],
       "sharpness_before": 74.19,
-      "sharpness_after": 72.17,
-      "ssim_improvement": 0.6661,
+      "sharpness_after": 50.93,
+      "ssim_improvement": 0.7193,
       "match_before": true,
       "match_after": true,
       "matched_identity": "Ranjhana"
@@ -1708,11 +1708,11 @@
         240
       ],
       "sharpness_before": 145.4,
-      "sharpness_after": 195.92,
-      "ssim_improvement": 0.6453,
+      "sharpness_after": 125.24,
+      "ssim_improvement": 0.7098,
       "match_before": true,
-      "match_after": false,
-      "matched_identity": null
+      "match_after": true,
+      "matched_identity": "AARAV"
     }
   ]
 }
