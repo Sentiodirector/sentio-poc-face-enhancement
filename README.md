@@ -6,7 +6,7 @@ This project is part of the **Sentio Proof-of-Concept assignment** for improving
 
 I am implementing and updating this pipeline in the following repository:
 
-https://github.com/Sentiodirector/sentio-poc-face-enhancement
+https://github.com/ashantfet/sentio-poc-face-enhancement
 
 All development is being done on my personal branch:
 
