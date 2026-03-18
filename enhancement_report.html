@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Face Enhancement Report</title>
+
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 0;
+                background: #f5f7fb;
+                color: #1f2937;
+            }
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 24px;
+            }
+            .header {
+                background: #111827;
+                color: white;
+                border-radius: 16px;
+                padding: 24px;
+                margin-bottom: 24px;
+            }
+            .header h1 {
+                margin: 0 0 10px 0;
+                font-size: 28px;
+            }
+            .muted {
+                color: #cbd5e1;
+                font-size: 14px;
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 16px;
+                margin-bottom: 24px;
+            }
+            .card {
+                background: white;
+                border-radius: 14px;
+                padding: 18px;
+                box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            }
+            .card h3 {
+                margin: 0 0 8px 0;
+                font-size: 14px;
+                color: #475569;
+            }
+            .value {
+                font-size: 26px;
+                font-weight: bold;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                background: white;
+                border-radius: 14px;
+                overflow: hidden;
+                box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            }
+            th, td {
+                border-bottom: 1px solid #e5e7eb;
+                padding: 14px;
+                text-align: center;
+                vertical-align: middle;
+                font-size: 14px;
+            }
+            th {
+                background: #e2e8f0;
+                color: #0f172a;
+            }
+            tr:hover {
+                background: #f8fafc;
+            }
+            img {
+                width: 140px;
+                height: 140px;
+                object-fit: cover;
+                border-radius: 10px;
+                border: 1px solid #cbd5e1;
+                background: #e5e7eb;
+            }
+            .note {
+                background: #fff7ed;
+                border-left: 4px solid #f97316;
+                padding: 14px;
+                border-radius: 10px;
+                margin: 18px 0 24px 0;
+                color: #7c2d12;
+            }
+        </style>
+        
+</head>
+<body>
+<div class='container'>
+<div class='header'>
+<h1>Low-Resolution CCTV Face Enhancement Report</h1>
+<div class='muted'>Generated offline on: 2026-03-18 23:04:58</div>
+<div class='muted'>Student submission report with A/B comparison and quality metrics.</div>
+</div>
+<div class='grid'>
+<div class='card'><h3>Total Faces</h3><div class='value'>10</div></div>
+<div class='card'><h3>Avg Sharpness (Raw)</h3><div class='value'>56.19</div></div>
+<div class='card'><h3>Avg Sharpness (Enhanced)</h3><div class='value'>565.10</div></div>
+<div class='card'><h3>Avg Sharpness Gain</h3><div class='value'>508.91</div></div>
+<div class='card'><h3>Avg SSIM</h3><div class='value'>0.4141</div></div>
+<div class='card'><h3>Avg Runtime / Face</h3><div class='value'>1022.27 ms</div></div>
+</div>
+<div class='note'><strong>Important note:</strong> The official assignment mentions a separate <code>reference_identities/</code> folder to compute recognition accuracy improvement. That folder is not present in the provided dataset bundle here. So this report measures the enhancement quality honestly using available metrics only: sharpness gain, SSIM, and runtime.</div>
+<table>
+<tr><th>Filename</th><th>Raw</th><th>Enhanced</th><th>Raw Sharpness</th><th>Enhanced Sharpness</th><th>Gain</th><th>SSIM</th><th>Runtime</th></tr>
+<tr><td>AARAV.png</td><td><img src='profiles/AARAV.png' alt='raw'></td><td><img src='enhanced_faces/AARAV.jpg' alt='enhanced'></td><td>49.57</td><td>571.43</td><td>521.86</td><td>0.2924</td><td>3433.92 ms</td></tr>
+<tr><td>Anamika.png</td><td><img src='profiles/Anamika.png' alt='raw'></td><td><img src='enhanced_faces/Anamika.jpg' alt='enhanced'></td><td>33.41</td><td>302.54</td><td>269.13</td><td>0.3303</td><td>462.62 ms</td></tr>
+<tr><td>Harshita.png</td><td><img src='profiles/Harshita.png' alt='raw'></td><td><img src='enhanced_faces/Harshita.jpg' alt='enhanced'></td><td>59.89</td><td>930.13</td><td>870.25</td><td>0.3035</td><td>1012.83 ms</td></tr>
+<tr><td>Jahanvi.png</td><td><img src='profiles/Jahanvi.png' alt='raw'></td><td><img src='enhanced_faces/Jahanvi.jpg' alt='enhanced'></td><td>82.86</td><td>433.27</td><td>350.41</td><td>0.5495</td><td>656.53 ms</td></tr>
+<tr><td>Manav.png</td><td><img src='profiles/Manav.png' alt='raw'></td><td><img src='enhanced_faces/Manav.jpg' alt='enhanced'></td><td>39.69</td><td>727.26</td><td>687.57</td><td>0.3202</td><td>1262.64 ms</td></tr>
+<tr><td>Mohini.png</td><td><img src='profiles/Mohini.png' alt='raw'></td><td><img src='enhanced_faces/Mohini.jpg' alt='enhanced'></td><td>68.34</td><td>602.80</td><td>534.46</td><td>0.2786</td><td>867.04 ms</td></tr>
+<tr><td>Ranjhana.png</td><td><img src='profiles/Ranjhana.png' alt='raw'></td><td><img src='enhanced_faces/Ranjhana.jpg' alt='enhanced'></td><td>35.58</td><td>275.76</td><td>240.18</td><td>0.7501</td><td>412.65 ms</td></tr>
+<tr><td>Rohini.png</td><td><img src='profiles/Rohini.png' alt='raw'></td><td><img src='enhanced_faces/Rohini.jpg' alt='enhanced'></td><td>51.53</td><td>333.23</td><td>281.70</td><td>0.3282</td><td>483.21 ms</td></tr>
+<tr><td>Sparshita.png</td><td><img src='profiles/Sparshita.png' alt='raw'></td><td><img src='enhanced_faces/Sparshita.jpg' alt='enhanced'></td><td>74.07</td><td>1190.81</td><td>1116.73</td><td>0.3755</td><td>1240.00 ms</td></tr>
+<tr><td>Sushmita.png</td><td><img src='profiles/Sushmita.png' alt='raw'></td><td><img src='enhanced_faces/Sushmita.jpg' alt='enhanced'></td><td>66.93</td><td>283.72</td><td>216.79</td><td>0.6125</td><td>391.23 ms</td></tr>
+</table>
+</div>
+</body>
+</html>
