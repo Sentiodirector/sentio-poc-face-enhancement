@@ -1,0 +1,2447 @@
+{
+  "schema_version": "1.0.0",
+  "summary": {
+    "total_faces": 109,
+    "total_processing_time_s": 6.7152,
+    "avg_processing_time_per_face_s": 0.0616,
+    "sharpness_improvement": {
+      "mean_raw": 149.8603,
+      "mean_enhanced": 571.9165,
+      "mean_gain": 422.0562,
+      "mean_ratio": 2.5118,
+      "max_ratio": 4.086
+    },
+    "ssim_summary": {
+      "mean": 0.2306,
+      "min": 0.0807,
+      "max": 0.4121
+    },
+    "pipeline_config": {
+      "stage1_denoising": {
+        "method": "fastNlMeansDenoisingColored",
+        "h": 8,
+        "hColor": 8,
+        "templateWindowSize": 7
+      },
+      "stage2_clahe": {
+        "colorspace": "LAB",
+        "channel": "L",
+        "clipLimit": 3.5,
+        "tileGridSize": [
+          4,
+          4
+        ]
+      },
+      "stage3_upscaling": {
+        "method": "Lanczos4",
+        "multi_step_threshold_px": 64,
+        "output_size": 240
+      },
+      "stage4_sharpening": {
+        "type": "zone_adaptive",
+        "strong_zone": "eyes_nose_25-65pct_height",
+        "gentle_zone": "remainder"
+      }
+    }
+  },
+  "faces": [
+    {
+      "filename": "AARAV_37.jpg",
+      "input_resolution": "83x83",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.7955,
+        "enhanced": 10.0105,
+        "gain": 6.2151,
+        "ratio": 2.6375
+      },
+      "ssim": {
+        "vs_reference": 0.2142,
+        "gain": -0.0957
+      },
+      "psnr_db": 10.133,
+      "recognition_accuracy": {
+        "raw": 0.2832,
+        "enhanced": 0.1115,
+        "improvement": -0.1717
+      },
+      "processing_time_s": 0.1067
+    },
+    {
+      "filename": "AARAV_41.jpg",
+      "input_resolution": "81x81",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.014,
+        "enhanced": 10.1774,
+        "gain": 6.1634,
+        "ratio": 2.5355
+      },
+      "ssim": {
+        "vs_reference": 0.2297,
+        "gain": -0.1022
+      },
+      "psnr_db": 10.4076,
+      "recognition_accuracy": {
+        "raw": 0.0882,
+        "enhanced": 0.0,
+        "improvement": -0.0882
+      },
+      "processing_time_s": 0.0282
+    },
+    {
+      "filename": "AARAV_48.jpg",
+      "input_resolution": "87x87",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.4534,
+        "enhanced": 10.4874,
+        "gain": 6.0339,
+        "ratio": 2.3549
+      },
+      "ssim": {
+        "vs_reference": 0.2291,
+        "gain": -0.0798
+      },
+      "psnr_db": 10.5182,
+      "recognition_accuracy": {
+        "raw": 0.1364,
+        "enhanced": 0.158,
+        "improvement": 0.0216
+      },
+      "processing_time_s": 0.0305
+    },
+    {
+      "filename": "AARAV_65.jpg",
+      "input_resolution": "90x90",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.3941,
+        "enhanced": 11.5405,
+        "gain": 7.1464,
+        "ratio": 2.6264
+      },
+      "ssim": {
+        "vs_reference": 0.2276,
+        "gain": -0.0912
+      },
+      "psnr_db": 10.3412,
+      "recognition_accuracy": {
+        "raw": 0.1427,
+        "enhanced": 0.2241,
+        "improvement": 0.0814
+      },
+      "processing_time_s": 0.0311
+    },
+    {
+      "filename": "AARAV_80.jpg",
+      "input_resolution": "91x91",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.5992,
+        "enhanced": 12.0547,
+        "gain": 7.4555,
+        "ratio": 2.621
+      },
+      "ssim": {
+        "vs_reference": 0.2319,
+        "gain": -0.0836
+      },
+      "psnr_db": 10.557,
+      "recognition_accuracy": {
+        "raw": 0.1608,
+        "enhanced": 0.296,
+        "improvement": 0.1352
+      },
+      "processing_time_s": 0.0318
+    },
+    {
+      "filename": "AARAV_97.jpg",
+      "input_resolution": "90x90",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.3962,
+        "enhanced": 12.0329,
+        "gain": 7.6367,
+        "ratio": 2.7371
+      },
+      "ssim": {
+        "vs_reference": 0.2235,
+        "gain": -0.0902
+      },
+      "psnr_db": 10.2324,
+      "recognition_accuracy": {
+        "raw": 0.1373,
+        "enhanced": 0.2639,
+        "improvement": 0.1266
+      },
+      "processing_time_s": 0.0325
+    },
+    {
+      "filename": "Anamika_10.jpg",
+      "input_resolution": "78x151",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.5082,
+        "enhanced": 18.381,
+        "gain": 13.8728,
+        "ratio": 4.0772
+      },
+      "ssim": {
+        "vs_reference": 0.2336,
+        "gain": -0.0786
+      },
+      "psnr_db": 9.4282,
+      "recognition_accuracy": {
+        "raw": 0.4199,
+        "enhanced": 0.4285,
+        "improvement": 0.0086
+      },
+      "processing_time_s": 0.0435
+    },
+    {
+      "filename": "Anamika_14.jpg",
+      "input_resolution": "90x90",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.7719,
+        "enhanced": 10.454,
+        "gain": 6.682,
+        "ratio": 2.7715
+      },
+      "ssim": {
+        "vs_reference": 0.1793,
+        "gain": -0.117
+      },
+      "psnr_db": 10.0501,
+      "recognition_accuracy": {
+        "raw": 0.3742,
+        "enhanced": 0.1709,
+        "improvement": -0.2033
+      },
+      "processing_time_s": 0.0306
+    },
+    {
+      "filename": "Anamika_16.jpg",
+      "input_resolution": "92x92",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.5726,
+        "enhanced": 13.8202,
+        "gain": 9.2475,
+        "ratio": 3.0224
+      },
+      "ssim": {
+        "vs_reference": 0.1616,
+        "gain": -0.1075
+      },
+      "psnr_db": 9.5262,
+      "recognition_accuracy": {
+        "raw": 0.6331,
+        "enhanced": 0.2517,
+        "improvement": -0.3814
+      },
+      "processing_time_s": 0.0333
+    },
+    {
+      "filename": "Anamika_17.jpg",
+      "input_resolution": "87x87",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.6197,
+        "enhanced": 5.6389,
+        "gain": 3.0191,
+        "ratio": 2.1525
+      },
+      "ssim": {
+        "vs_reference": 0.2133,
+        "gain": -0.1017
+      },
+      "psnr_db": 10.832,
+      "recognition_accuracy": {
+        "raw": 0.3063,
+        "enhanced": 0.1668,
+        "improvement": -0.1395
+      },
+      "processing_time_s": 0.0303
+    },
+    {
+      "filename": "Anamika_18.jpg",
+      "input_resolution": "94x94",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 5.9625,
+        "enhanced": 15.9365,
+        "gain": 9.974,
+        "ratio": 2.6728
+      },
+      "ssim": {
+        "vs_reference": 0.2016,
+        "gain": -0.1066
+      },
+      "psnr_db": 9.5188,
+      "recognition_accuracy": {
+        "raw": 0.3855,
+        "enhanced": 0.3322,
+        "improvement": -0.0533
+      },
+      "processing_time_s": 0.034
+    },
+    {
+      "filename": "Anamika_2.jpg",
+      "input_resolution": "86x86",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.6785,
+        "enhanced": 5.8464,
+        "gain": 3.1679,
+        "ratio": 2.1827
+      },
+      "ssim": {
+        "vs_reference": 0.2041,
+        "gain": -0.1022
+      },
+      "psnr_db": 10.6536,
+      "recognition_accuracy": {
+        "raw": 0.296,
+        "enhanced": 0.178,
+        "improvement": -0.118
+      },
+      "processing_time_s": 0.0307
+    },
+    {
+      "filename": "Anamika_20.jpg",
+      "input_resolution": "82x136",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 5.0468,
+        "enhanced": 15.8708,
+        "gain": 10.824,
+        "ratio": 3.1447
+      },
+      "ssim": {
+        "vs_reference": 0.2485,
+        "gain": -0.0801
+      },
+      "psnr_db": 9.9225,
+      "recognition_accuracy": {
+        "raw": 0.423,
+        "enhanced": 0.4524,
+        "improvement": 0.0294
+      },
+      "processing_time_s": 0.0418
+    },
+    {
+      "filename": "Anamika_21.jpg",
+      "input_resolution": "127x127",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 24.226,
+        "enhanced": 91.3076,
+        "gain": 67.0816,
+        "ratio": 3.769
+      },
+      "ssim": {
+        "vs_reference": 0.0994,
+        "gain": -0.054
+      },
+      "psnr_db": 7.6699,
+      "recognition_accuracy": {
+        "raw": 0.3898,
+        "enhanced": 0.289,
+        "improvement": -0.1008
+      },
+      "processing_time_s": 0.0497
+    },
+    {
+      "filename": "Anamika_23.jpg",
+      "input_resolution": "57x57",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.2776,
+        "enhanced": 5.8972,
+        "gain": 3.6197,
+        "ratio": 2.5893
+      },
+      "ssim": {
+        "vs_reference": 0.1908,
+        "gain": -0.0489
+      },
+      "psnr_db": 8.6884,
+      "recognition_accuracy": {
+        "raw": 0.5684,
+        "enhanced": 0.6041,
+        "improvement": 0.0357
+      },
+      "processing_time_s": 0.0205
+    },
+    {
+      "filename": "Anamika_29.jpg",
+      "input_resolution": "89x89",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.6119,
+        "enhanced": 9.6427,
+        "gain": 6.0308,
+        "ratio": 2.6697
+      },
+      "ssim": {
+        "vs_reference": 0.1929,
+        "gain": -0.1141
+      },
+      "psnr_db": 9.9736,
+      "recognition_accuracy": {
+        "raw": 0.4113,
+        "enhanced": 0.1816,
+        "improvement": -0.2297
+      },
+      "processing_time_s": 0.0314
+    },
+    {
+      "filename": "Anamika_30.jpg",
+      "input_resolution": "90x134",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 5.1285,
+        "enhanced": 14.6995,
+        "gain": 9.571,
+        "ratio": 2.8662
+      },
+      "ssim": {
+        "vs_reference": 0.2685,
+        "gain": -0.0708
+      },
+      "psnr_db": 10.3824,
+      "recognition_accuracy": {
+        "raw": 0.4285,
+        "enhanced": 0.4697,
+        "improvement": 0.0412
+      },
+      "processing_time_s": 0.0422
+    },
+    {
+      "filename": "Anamika_31.jpg",
+      "input_resolution": "94x94",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 6.1054,
+        "enhanced": 16.5891,
+        "gain": 10.4837,
+        "ratio": 2.7171
+      },
+      "ssim": {
+        "vs_reference": 0.2032,
+        "gain": -0.1035
+      },
+      "psnr_db": 9.4967,
+      "recognition_accuracy": {
+        "raw": 0.3824,
+        "enhanced": 0.3453,
+        "improvement": -0.0371
+      },
+      "processing_time_s": 0.0348
+    },
+    {
+      "filename": "Anamika_34.jpg",
+      "input_resolution": "87x87",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.6076,
+        "enhanced": 5.5772,
+        "gain": 2.9695,
+        "ratio": 2.1388
+      },
+      "ssim": {
+        "vs_reference": 0.2168,
+        "gain": -0.1046
+      },
+      "psnr_db": 10.9579,
+      "recognition_accuracy": {
+        "raw": 0.316,
+        "enhanced": 0.1631,
+        "improvement": -0.1529
+      },
+      "processing_time_s": 0.033
+    },
+    {
+      "filename": "Anamika_4.jpg",
+      "input_resolution": "94x94",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 6.1676,
+        "enhanced": 16.1162,
+        "gain": 9.9486,
+        "ratio": 2.613
+      },
+      "ssim": {
+        "vs_reference": 0.2031,
+        "gain": -0.1064
+      },
+      "psnr_db": 9.5228,
+      "recognition_accuracy": {
+        "raw": 0.3758,
+        "enhanced": 0.3137,
+        "improvement": -0.0621
+      },
+      "processing_time_s": 0.034
+    },
+    {
+      "filename": "Anamika_40.jpg",
+      "input_resolution": "65x118",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.8512,
+        "enhanced": 6.6656,
+        "gain": 3.8144,
+        "ratio": 2.3378
+      },
+      "ssim": {
+        "vs_reference": 0.2842,
+        "gain": -0.0727
+      },
+      "psnr_db": 9.7783,
+      "recognition_accuracy": {
+        "raw": 0.3541,
+        "enhanced": 0.4656,
+        "improvement": 0.1115
+      },
+      "processing_time_s": 0.0333
+    },
+    {
+      "filename": "Anamika_43.jpg",
+      "input_resolution": "93x93",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 5.2441,
+        "enhanced": 16.319,
+        "gain": 11.0749,
+        "ratio": 3.1119
+      },
+      "ssim": {
+        "vs_reference": 0.1785,
+        "gain": -0.11
+      },
+      "psnr_db": 9.7166,
+      "recognition_accuracy": {
+        "raw": 0.7299,
+        "enhanced": 0.3201,
+        "improvement": -0.4098
+      },
+      "processing_time_s": 0.034
+    },
+    {
+      "filename": "Anamika_44.jpg",
+      "input_resolution": "88x88",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.8294,
+        "enhanced": 9.6443,
+        "gain": 5.8149,
+        "ratio": 2.5185
+      },
+      "ssim": {
+        "vs_reference": 0.1964,
+        "gain": -0.1219
+      },
+      "psnr_db": 10.1162,
+      "recognition_accuracy": {
+        "raw": 0.3929,
+        "enhanced": 0.1675,
+        "improvement": -0.2254
+      },
+      "processing_time_s": 0.0315
+    },
+    {
+      "filename": "Anamika_45.jpg",
+      "input_resolution": "84x84",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.5658,
+        "enhanced": 5.9147,
+        "gain": 3.3489,
+        "ratio": 2.3052
+      },
+      "ssim": {
+        "vs_reference": 0.1998,
+        "gain": -0.1071
+      },
+      "psnr_db": 10.4359,
+      "recognition_accuracy": {
+        "raw": 0.3344,
+        "enhanced": 0.1786,
+        "improvement": -0.1558
+      },
+      "processing_time_s": 0.029
+    },
+    {
+      "filename": "Anamika_46.jpg",
+      "input_resolution": "93x93",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 6.3881,
+        "enhanced": 17.0417,
+        "gain": 10.6537,
+        "ratio": 2.6677
+      },
+      "ssim": {
+        "vs_reference": 0.1999,
+        "gain": -0.1058
+      },
+      "psnr_db": 9.5523,
+      "recognition_accuracy": {
+        "raw": 0.3682,
+        "enhanced": 0.3164,
+        "improvement": -0.0518
+      },
+      "processing_time_s": 0.0342
+    },
+    {
+      "filename": "Anamika_47.jpg",
+      "input_resolution": "87x87",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.6543,
+        "enhanced": 7.435,
+        "gain": 4.7807,
+        "ratio": 2.8011
+      },
+      "ssim": {
+        "vs_reference": 0.2655,
+        "gain": -0.1
+      },
+      "psnr_db": 10.8172,
+      "recognition_accuracy": {
+        "raw": 0.5777,
+        "enhanced": 0.4613,
+        "improvement": -0.1164
+      },
+      "processing_time_s": 0.0325
+    },
+    {
+      "filename": "Anamika_5.jpg",
+      "input_resolution": "96x96",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 5.6324,
+        "enhanced": 17.1484,
+        "gain": 11.516,
+        "ratio": 3.0446
+      },
+      "ssim": {
+        "vs_reference": 0.1648,
+        "gain": -0.1079
+      },
+      "psnr_db": 9.8353,
+      "recognition_accuracy": {
+        "raw": 0.6801,
+        "enhanced": 0.3004,
+        "improvement": -0.3797
+      },
+      "processing_time_s": 0.0341
+    },
+    {
+      "filename": "Anamika_52.jpg",
+      "input_resolution": "124x124",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 19.969,
+        "enhanced": 63.9294,
+        "gain": 43.9604,
+        "ratio": 3.2014
+      },
+      "ssim": {
+        "vs_reference": 0.099,
+        "gain": -0.0651
+      },
+      "psnr_db": 7.6058,
+      "recognition_accuracy": {
+        "raw": 0.3367,
+        "enhanced": 0.2722,
+        "improvement": -0.0645
+      },
+      "processing_time_s": 0.0512
+    },
+    {
+      "filename": "Anamika_55.jpg",
+      "input_resolution": "95x95",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 5.09,
+        "enhanced": 14.94,
+        "gain": 9.8499,
+        "ratio": 2.9351
+      },
+      "ssim": {
+        "vs_reference": 0.2307,
+        "gain": 0.0074
+      },
+      "psnr_db": 10.3967,
+      "recognition_accuracy": {
+        "raw": 0.5442,
+        "enhanced": 0.4186,
+        "improvement": -0.1256
+      },
+      "processing_time_s": 0.0359
+    },
+    {
+      "filename": "Anamika_59.jpg",
+      "input_resolution": "86x86",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.8295,
+        "enhanced": 9.1575,
+        "gain": 5.3281,
+        "ratio": 2.3913
+      },
+      "ssim": {
+        "vs_reference": 0.196,
+        "gain": -0.1326
+      },
+      "psnr_db": 10.2243,
+      "recognition_accuracy": {
+        "raw": 0.3744,
+        "enhanced": 0.1725,
+        "improvement": -0.2019
+      },
+      "processing_time_s": 0.0336
+    },
+    {
+      "filename": "Anamika_6.jpg",
+      "input_resolution": "87x87",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.0102,
+        "enhanced": 10.9624,
+        "gain": 6.9522,
+        "ratio": 2.7336
+      },
+      "ssim": {
+        "vs_reference": 0.1773,
+        "gain": -0.1162
+      },
+      "psnr_db": 9.6975,
+      "recognition_accuracy": {
+        "raw": 0.4248,
+        "enhanced": 0.1795,
+        "improvement": -0.2453
+      },
+      "processing_time_s": 0.0391
+    },
+    {
+      "filename": "Anamika_61.jpg",
+      "input_resolution": "94x94",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.9424,
+        "enhanced": 14.3493,
+        "gain": 9.4069,
+        "ratio": 2.9033
+      },
+      "ssim": {
+        "vs_reference": 0.1764,
+        "gain": -0.1118
+      },
+      "psnr_db": 9.7759,
+      "recognition_accuracy": {
+        "raw": 0.7586,
+        "enhanced": 0.304,
+        "improvement": -0.4546
+      },
+      "processing_time_s": 0.0391
+    },
+    {
+      "filename": "Anamika_62.jpg",
+      "input_resolution": "86x86",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.3698,
+        "enhanced": 5.8762,
+        "gain": 3.5065,
+        "ratio": 2.4797
+      },
+      "ssim": {
+        "vs_reference": 0.2935,
+        "gain": -0.093
+      },
+      "psnr_db": 10.9437,
+      "recognition_accuracy": {
+        "raw": 0.4505,
+        "enhanced": 0.4124,
+        "improvement": -0.0381
+      },
+      "processing_time_s": 0.0336
+    },
+    {
+      "filename": "Anamika_63.jpg",
+      "input_resolution": "94x94",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 6.5141,
+        "enhanced": 17.2244,
+        "gain": 10.7103,
+        "ratio": 2.6442
+      },
+      "ssim": {
+        "vs_reference": 0.198,
+        "gain": -0.1072
+      },
+      "psnr_db": 9.6116,
+      "recognition_accuracy": {
+        "raw": 0.3693,
+        "enhanced": 0.3176,
+        "improvement": -0.0517
+      },
+      "processing_time_s": 0.0357
+    },
+    {
+      "filename": "Anamika_66.jpg",
+      "input_resolution": "85x85",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.602,
+        "enhanced": 5.6476,
+        "gain": 3.0456,
+        "ratio": 2.1705
+      },
+      "ssim": {
+        "vs_reference": 0.2082,
+        "gain": -0.1
+      },
+      "psnr_db": 10.7679,
+      "recognition_accuracy": {
+        "raw": 0.3315,
+        "enhanced": 0.1884,
+        "improvement": -0.1431
+      },
+      "processing_time_s": 0.03
+    },
+    {
+      "filename": "Anamika_67.jpg",
+      "input_resolution": "129x129",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 22.6833,
+        "enhanced": 76.0246,
+        "gain": 53.3413,
+        "ratio": 3.3516
+      },
+      "ssim": {
+        "vs_reference": 0.1022,
+        "gain": -0.0581
+      },
+      "psnr_db": 7.7124,
+      "recognition_accuracy": {
+        "raw": 0.3284,
+        "enhanced": 0.2592,
+        "improvement": -0.0692
+      },
+      "processing_time_s": 0.0539
+    },
+    {
+      "filename": "Anamika_75.jpg",
+      "input_resolution": "82x82",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.1446,
+        "enhanced": 4.481,
+        "gain": 2.3364,
+        "ratio": 2.0894
+      },
+      "ssim": {
+        "vs_reference": 0.2644,
+        "gain": -0.1104
+      },
+      "psnr_db": 10.7437,
+      "recognition_accuracy": {
+        "raw": 0.6537,
+        "enhanced": 0.456,
+        "improvement": -0.1977
+      },
+      "processing_time_s": 0.0298
+    },
+    {
+      "filename": "Anamika_76.jpg",
+      "input_resolution": "76x76",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.8915,
+        "enhanced": 8.0783,
+        "gain": 4.1868,
+        "ratio": 2.0759
+      },
+      "ssim": {
+        "vs_reference": 0.2426,
+        "gain": -0.0944
+      },
+      "psnr_db": 10.5403,
+      "recognition_accuracy": {
+        "raw": 0.2583,
+        "enhanced": 0.1409,
+        "improvement": -0.1174
+      },
+      "processing_time_s": 0.0281
+    },
+    {
+      "filename": "Anamika_77.jpg",
+      "input_resolution": "94x94",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 6.4985,
+        "enhanced": 17.3929,
+        "gain": 10.8944,
+        "ratio": 2.6765
+      },
+      "ssim": {
+        "vs_reference": 0.2015,
+        "gain": -0.1085
+      },
+      "psnr_db": 9.6914,
+      "recognition_accuracy": {
+        "raw": 0.3648,
+        "enhanced": 0.324,
+        "improvement": -0.0408
+      },
+      "processing_time_s": 0.0338
+    },
+    {
+      "filename": "Anamika_78.jpg",
+      "input_resolution": "93x93",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.1551,
+        "enhanced": 11.7918,
+        "gain": 7.6368,
+        "ratio": 2.8379
+      },
+      "ssim": {
+        "vs_reference": 0.1781,
+        "gain": -0.1077
+      },
+      "psnr_db": 10.0607,
+      "recognition_accuracy": {
+        "raw": 0.6666,
+        "enhanced": 0.2824,
+        "improvement": -0.3842
+      },
+      "processing_time_s": 0.0341
+    },
+    {
+      "filename": "Anamika_79.jpg",
+      "input_resolution": "92x92",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.1356,
+        "enhanced": 12.6643,
+        "gain": 8.5287,
+        "ratio": 3.0623
+      },
+      "ssim": {
+        "vs_reference": 0.2106,
+        "gain": -0.1146
+      },
+      "psnr_db": 10.2993,
+      "recognition_accuracy": {
+        "raw": 0.3592,
+        "enhanced": 0.1882,
+        "improvement": -0.171
+      },
+      "processing_time_s": 0.0327
+    },
+    {
+      "filename": "Anamika_81.jpg",
+      "input_resolution": "83x83",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.5277,
+        "enhanced": 5.562,
+        "gain": 3.0344,
+        "ratio": 2.2005
+      },
+      "ssim": {
+        "vs_reference": 0.1942,
+        "gain": -0.1125
+      },
+      "psnr_db": 10.3713,
+      "recognition_accuracy": {
+        "raw": 0.3361,
+        "enhanced": 0.1798,
+        "improvement": -0.1563
+      },
+      "processing_time_s": 0.0297
+    },
+    {
+      "filename": "Anamika_90.jpg",
+      "input_resolution": "83x83",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.4769,
+        "enhanced": 6.1448,
+        "gain": 3.6679,
+        "ratio": 2.4808
+      },
+      "ssim": {
+        "vs_reference": 0.2547,
+        "gain": -0.0939
+      },
+      "psnr_db": 10.7251,
+      "recognition_accuracy": {
+        "raw": 0.6946,
+        "enhanced": 0.4892,
+        "improvement": -0.2054
+      },
+      "processing_time_s": 0.0298
+    },
+    {
+      "filename": "Anamika_92.jpg",
+      "input_resolution": "94x94",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 6.7011,
+        "enhanced": 17.4856,
+        "gain": 10.7844,
+        "ratio": 2.6093
+      },
+      "ssim": {
+        "vs_reference": 0.1978,
+        "gain": -0.1089
+      },
+      "psnr_db": 9.5927,
+      "recognition_accuracy": {
+        "raw": 0.3645,
+        "enhanced": 0.3092,
+        "improvement": -0.0553
+      },
+      "processing_time_s": 0.0343
+    },
+    {
+      "filename": "Anamika_94.jpg",
+      "input_resolution": "85x85",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.5987,
+        "enhanced": 5.9905,
+        "gain": 3.3918,
+        "ratio": 2.3052
+      },
+      "ssim": {
+        "vs_reference": 0.2092,
+        "gain": -0.099
+      },
+      "psnr_db": 10.7724,
+      "recognition_accuracy": {
+        "raw": 0.3041,
+        "enhanced": 0.1857,
+        "improvement": -0.1184
+      },
+      "processing_time_s": 0.0306
+    },
+    {
+      "filename": "Anamika_95.jpg",
+      "input_resolution": "94x94",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.0885,
+        "enhanced": 11.8399,
+        "gain": 7.7514,
+        "ratio": 2.8959
+      },
+      "ssim": {
+        "vs_reference": 0.2178,
+        "gain": -0.1164
+      },
+      "psnr_db": 10.6676,
+      "recognition_accuracy": {
+        "raw": 0.3518,
+        "enhanced": 0.1862,
+        "improvement": -0.1656
+      },
+      "processing_time_s": 0.0343
+    },
+    {
+      "filename": "Anamika_96.jpg",
+      "input_resolution": "95x95",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 5.1229,
+        "enhanced": 12.5294,
+        "gain": 7.4065,
+        "ratio": 2.4458
+      },
+      "ssim": {
+        "vs_reference": 0.1746,
+        "gain": -0.1019
+      },
+      "psnr_db": 9.938,
+      "recognition_accuracy": {
+        "raw": 0.7204,
+        "enhanced": 0.3437,
+        "improvement": -0.3767
+      },
+      "processing_time_s": 0.0356
+    },
+    {
+      "filename": "Harshita_10.jpg",
+      "input_resolution": "48x57",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.144,
+        "enhanced": 4.9895,
+        "gain": 2.8454,
+        "ratio": 2.3271
+      },
+      "ssim": {
+        "vs_reference": 0.1644,
+        "gain": -0.087
+      },
+      "psnr_db": 9.5992,
+      "recognition_accuracy": {
+        "raw": 0.4054,
+        "enhanced": 0.1332,
+        "improvement": -0.2722
+      },
+      "processing_time_s": 0.0206
+    },
+    {
+      "filename": "Harshita_100.jpg",
+      "input_resolution": "67x67",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.2193,
+        "enhanced": 4.0488,
+        "gain": 1.8296,
+        "ratio": 1.8244
+      },
+      "ssim": {
+        "vs_reference": 0.2395,
+        "gain": -0.0447
+      },
+      "psnr_db": 11.1564,
+      "recognition_accuracy": {
+        "raw": 0.1671,
+        "enhanced": 0.0902,
+        "improvement": -0.0769
+      },
+      "processing_time_s": 0.0245
+    },
+    {
+      "filename": "Harshita_20.jpg",
+      "input_resolution": "55x72",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.5467,
+        "enhanced": 6.4582,
+        "gain": 3.9115,
+        "ratio": 2.5359
+      },
+      "ssim": {
+        "vs_reference": 0.1609,
+        "gain": -0.0789
+      },
+      "psnr_db": 9.2754,
+      "recognition_accuracy": {
+        "raw": 0.4224,
+        "enhanced": 0.1466,
+        "improvement": -0.2758
+      },
+      "processing_time_s": 0.0267
+    },
+    {
+      "filename": "Harshita_30.jpg",
+      "input_resolution": "57x82",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.0342,
+        "enhanced": 9.4898,
+        "gain": 6.4556,
+        "ratio": 3.1276
+      },
+      "ssim": {
+        "vs_reference": 0.1437,
+        "gain": -0.0788
+      },
+      "psnr_db": 8.6674,
+      "recognition_accuracy": {
+        "raw": 0.3611,
+        "enhanced": 0.1392,
+        "improvement": -0.2219
+      },
+      "processing_time_s": 0.0279
+    },
+    {
+      "filename": "Harshita_40.jpg",
+      "input_resolution": "50x61",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.2993,
+        "enhanced": 5.1739,
+        "gain": 2.8746,
+        "ratio": 2.2502
+      },
+      "ssim": {
+        "vs_reference": 0.1585,
+        "gain": -0.084
+      },
+      "psnr_db": 9.994,
+      "recognition_accuracy": {
+        "raw": 0.3923,
+        "enhanced": 0.1797,
+        "improvement": -0.2126
+      },
+      "processing_time_s": 0.0222
+    },
+    {
+      "filename": "Harshita_49.jpg",
+      "input_resolution": "37x37",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.1313,
+        "enhanced": 3.8408,
+        "gain": 1.7095,
+        "ratio": 1.8021
+      },
+      "ssim": {
+        "vs_reference": 0.2516,
+        "gain": 0.0035
+      },
+      "psnr_db": 10.1548,
+      "recognition_accuracy": {
+        "raw": 0.5378,
+        "enhanced": 0.4668,
+        "improvement": -0.071
+      },
+      "processing_time_s": 0.0168
+    },
+    {
+      "filename": "Harshita_58.jpg",
+      "input_resolution": "75x75",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.5081,
+        "enhanced": 7.6283,
+        "gain": 4.1202,
+        "ratio": 2.1745
+      },
+      "ssim": {
+        "vs_reference": 0.253,
+        "gain": -0.0389
+      },
+      "psnr_db": 10.9268,
+      "recognition_accuracy": {
+        "raw": 0.184,
+        "enhanced": 0.0917,
+        "improvement": -0.0923
+      },
+      "processing_time_s": 0.0257
+    },
+    {
+      "filename": "Harshita_69.jpg",
+      "input_resolution": "68x68",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.2934,
+        "enhanced": 4.6661,
+        "gain": 2.3727,
+        "ratio": 2.0346
+      },
+      "ssim": {
+        "vs_reference": 0.2411,
+        "gain": -0.045
+      },
+      "psnr_db": 10.9416,
+      "recognition_accuracy": {
+        "raw": 0.1744,
+        "enhanced": 0.1206,
+        "improvement": -0.0538
+      },
+      "processing_time_s": 0.0235
+    },
+    {
+      "filename": "Harshita_89.jpg",
+      "input_resolution": "72x72",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.196,
+        "enhanced": 7.9632,
+        "gain": 4.7671,
+        "ratio": 2.4916
+      },
+      "ssim": {
+        "vs_reference": 0.2448,
+        "gain": -0.0437
+      },
+      "psnr_db": 10.4763,
+      "recognition_accuracy": {
+        "raw": 0.1682,
+        "enhanced": 0.0554,
+        "improvement": -0.1128
+      },
+      "processing_time_s": 0.0251
+    },
+    {
+      "filename": "Jahanvi_53.jpg",
+      "input_resolution": "231x231",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 181.3404,
+        "enhanced": 740.9603,
+        "gain": 559.6199,
+        "ratio": 4.086
+      },
+      "ssim": {
+        "vs_reference": 0.1646,
+        "gain": -0.0412
+      },
+      "psnr_db": 7.0267,
+      "recognition_accuracy": {
+        "raw": 0.0961,
+        "enhanced": 0.1041,
+        "improvement": 0.008
+      },
+      "processing_time_s": 0.1232
+    },
+    {
+      "filename": "Jahanvi_72.jpg",
+      "input_resolution": "244x244",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 229.2291,
+        "enhanced": 900.9922,
+        "gain": 671.7631,
+        "ratio": 3.9305
+      },
+      "ssim": {
+        "vs_reference": 0.1711,
+        "gain": -0.0458
+      },
+      "psnr_db": 7.0527,
+      "recognition_accuracy": {
+        "raw": 0.0912,
+        "enhanced": 0.0977,
+        "improvement": 0.0065
+      },
+      "processing_time_s": 0.1596
+    },
+    {
+      "filename": "Manav_101.jpg",
+      "input_resolution": "382x382",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2536.0993,
+        "enhanced": 9962.9753,
+        "gain": 7426.876,
+        "ratio": 3.9285
+      },
+      "ssim": {
+        "vs_reference": 0.081,
+        "gain": -0.022
+      },
+      "psnr_db": 5.8238,
+      "recognition_accuracy": {
+        "raw": 0.1583,
+        "enhanced": 0.4792,
+        "improvement": 0.3209
+      },
+      "processing_time_s": 0.2918
+    },
+    {
+      "filename": "Manav_11.jpg",
+      "input_resolution": "382x382",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2537.3672,
+        "enhanced": 9738.3929,
+        "gain": 7201.0257,
+        "ratio": 3.838
+      },
+      "ssim": {
+        "vs_reference": 0.0819,
+        "gain": -0.0196
+      },
+      "psnr_db": 5.801,
+      "recognition_accuracy": {
+        "raw": 0.1511,
+        "enhanced": 0.473,
+        "improvement": 0.3219
+      },
+      "processing_time_s": 0.2928
+    },
+    {
+      "filename": "Manav_19.jpg",
+      "input_resolution": "57x57",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.1131,
+        "enhanced": 8.5087,
+        "gain": 4.3956,
+        "ratio": 2.0687
+      },
+      "ssim": {
+        "vs_reference": 0.1095,
+        "gain": -0.0505
+      },
+      "psnr_db": 6.183,
+      "recognition_accuracy": {
+        "raw": 0.2708,
+        "enhanced": 0.2134,
+        "improvement": -0.0574
+      },
+      "processing_time_s": 0.0232
+    },
+    {
+      "filename": "Manav_20.jpg",
+      "input_resolution": "123x123",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 56.0057,
+        "enhanced": 99.6422,
+        "gain": 43.6365,
+        "ratio": 1.7791
+      },
+      "ssim": {
+        "vs_reference": 0.0907,
+        "gain": -0.0097
+      },
+      "psnr_db": 5.0853,
+      "recognition_accuracy": {
+        "raw": 0.5139,
+        "enhanced": 0.5152,
+        "improvement": 0.0013
+      },
+      "processing_time_s": 0.0483
+    },
+    {
+      "filename": "Manav_25.jpg",
+      "input_resolution": "377x377",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2474.6487,
+        "enhanced": 9543.3048,
+        "gain": 7068.6561,
+        "ratio": 3.8564
+      },
+      "ssim": {
+        "vs_reference": 0.0827,
+        "gain": -0.0195
+      },
+      "psnr_db": 5.8242,
+      "recognition_accuracy": {
+        "raw": 0.1665,
+        "enhanced": 0.4761,
+        "improvement": 0.3096
+      },
+      "processing_time_s": 0.2825
+    },
+    {
+      "filename": "Manav_32.jpg",
+      "input_resolution": "63x63",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.5667,
+        "enhanced": 8.563,
+        "gain": 3.9964,
+        "ratio": 1.8751
+      },
+      "ssim": {
+        "vs_reference": 0.1158,
+        "gain": -0.0546
+      },
+      "psnr_db": 6.5994,
+      "recognition_accuracy": {
+        "raw": 0.2229,
+        "enhanced": 0.25,
+        "improvement": 0.0271
+      },
+      "processing_time_s": 0.0236
+    },
+    {
+      "filename": "Manav_35.jpg",
+      "input_resolution": "123x123",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 55.9717,
+        "enhanced": 99.5015,
+        "gain": 43.5298,
+        "ratio": 1.7777
+      },
+      "ssim": {
+        "vs_reference": 0.0907,
+        "gain": -0.0097
+      },
+      "psnr_db": 5.0867,
+      "recognition_accuracy": {
+        "raw": 0.5138,
+        "enhanced": 0.5151,
+        "improvement": 0.0013
+      },
+      "processing_time_s": 0.0486
+    },
+    {
+      "filename": "Manav_56.jpg",
+      "input_resolution": "382x382",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2560.3866,
+        "enhanced": 9924.8129,
+        "gain": 7364.4263,
+        "ratio": 3.8763
+      },
+      "ssim": {
+        "vs_reference": 0.0813,
+        "gain": -0.0206
+      },
+      "psnr_db": 5.8147,
+      "recognition_accuracy": {
+        "raw": 0.186,
+        "enhanced": 0.4825,
+        "improvement": 0.2965
+      },
+      "processing_time_s": 0.2894
+    },
+    {
+      "filename": "Manav_64.jpg",
+      "input_resolution": "142x142",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 31.479,
+        "enhanced": 101.183,
+        "gain": 69.704,
+        "ratio": 3.2143
+      },
+      "ssim": {
+        "vs_reference": 0.1895,
+        "gain": -0.1368
+      },
+      "psnr_db": 9.7032,
+      "recognition_accuracy": {
+        "raw": 0.282,
+        "enhanced": 0.0824,
+        "improvement": -0.1996
+      },
+      "processing_time_s": 0.0575
+    },
+    {
+      "filename": "Manav_7.jpg",
+      "input_resolution": "123x123",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 56.3485,
+        "enhanced": 101.6897,
+        "gain": 45.3412,
+        "ratio": 1.8047
+      },
+      "ssim": {
+        "vs_reference": 0.0907,
+        "gain": -0.0098
+      },
+      "psnr_db": 5.0823,
+      "recognition_accuracy": {
+        "raw": 0.5123,
+        "enhanced": 0.5137,
+        "improvement": 0.0014
+      },
+      "processing_time_s": 0.0469
+    },
+    {
+      "filename": "Manav_70.jpg",
+      "input_resolution": "382x382",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2556.0269,
+        "enhanced": 9915.3202,
+        "gain": 7359.2933,
+        "ratio": 3.8792
+      },
+      "ssim": {
+        "vs_reference": 0.0807,
+        "gain": -0.0211
+      },
+      "psnr_db": 5.8186,
+      "recognition_accuracy": {
+        "raw": 0.1954,
+        "enhanced": 0.4825,
+        "improvement": 0.2871
+      },
+      "processing_time_s": 0.2922
+    },
+    {
+      "filename": "Manav_83.jpg",
+      "input_resolution": "125x125",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 56.8536,
+        "enhanced": 107.4261,
+        "gain": 50.5724,
+        "ratio": 1.8895
+      },
+      "ssim": {
+        "vs_reference": 0.092,
+        "gain": -0.0086
+      },
+      "psnr_db": 5.1301,
+      "recognition_accuracy": {
+        "raw": 0.5133,
+        "enhanced": 0.5133,
+        "improvement": 0.0
+      },
+      "processing_time_s": 0.0482
+    },
+    {
+      "filename": "Manav_85.jpg",
+      "input_resolution": "74x74",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.1564,
+        "enhanced": 5.9177,
+        "gain": 2.7613,
+        "ratio": 1.8748
+      },
+      "ssim": {
+        "vs_reference": 0.2828,
+        "gain": -0.0461
+      },
+      "psnr_db": 10.2786,
+      "recognition_accuracy": {
+        "raw": 0.4916,
+        "enhanced": 0.4929,
+        "improvement": 0.0013
+      },
+      "processing_time_s": 0.0264
+    },
+    {
+      "filename": "Manav_87.jpg",
+      "input_resolution": "382x382",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2555.4054,
+        "enhanced": 9956.664,
+        "gain": 7401.2586,
+        "ratio": 3.8963
+      },
+      "ssim": {
+        "vs_reference": 0.0814,
+        "gain": -0.0215
+      },
+      "psnr_db": 5.8374,
+      "recognition_accuracy": {
+        "raw": 0.1847,
+        "enhanced": 0.4826,
+        "improvement": 0.2979
+      },
+      "processing_time_s": 0.2943
+    },
+    {
+      "filename": "Manav_98.jpg",
+      "input_resolution": "122x122",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 54.1587,
+        "enhanced": 97.692,
+        "gain": 43.5333,
+        "ratio": 1.8038
+      },
+      "ssim": {
+        "vs_reference": 0.0912,
+        "gain": -0.0093
+      },
+      "psnr_db": 5.0448,
+      "recognition_accuracy": {
+        "raw": 0.5118,
+        "enhanced": 0.5072,
+        "improvement": -0.0046
+      },
+      "processing_time_s": 0.0457
+    },
+    {
+      "filename": "Ranjhana_1.jpg",
+      "input_resolution": "74x74",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.2166,
+        "enhanced": 6.7658,
+        "gain": 3.5492,
+        "ratio": 2.1034
+      },
+      "ssim": {
+        "vs_reference": 0.3114,
+        "gain": -0.0751
+      },
+      "psnr_db": 10.3986,
+      "recognition_accuracy": {
+        "raw": 0.1992,
+        "enhanced": 0.0109,
+        "improvement": -0.1883
+      },
+      "processing_time_s": 0.0251
+    },
+    {
+      "filename": "Ranjhana_13.jpg",
+      "input_resolution": "72x72",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.0482,
+        "enhanced": 7.2195,
+        "gain": 4.1713,
+        "ratio": 2.3684
+      },
+      "ssim": {
+        "vs_reference": 0.2961,
+        "gain": -0.0953
+      },
+      "psnr_db": 10.0122,
+      "recognition_accuracy": {
+        "raw": 0.1684,
+        "enhanced": 0.0094,
+        "improvement": -0.159
+      },
+      "processing_time_s": 0.0261
+    },
+    {
+      "filename": "Ranjhana_22.jpg",
+      "input_resolution": "70x70",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.103,
+        "enhanced": 4.8071,
+        "gain": 2.7041,
+        "ratio": 2.2858
+      },
+      "ssim": {
+        "vs_reference": 0.3891,
+        "gain": -0.0168
+      },
+      "psnr_db": 12.0416,
+      "recognition_accuracy": {
+        "raw": 0.1869,
+        "enhanced": 0.0129,
+        "improvement": -0.174
+      },
+      "processing_time_s": 0.0242
+    },
+    {
+      "filename": "Ranjhana_28.jpg",
+      "input_resolution": "74x74",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.2146,
+        "enhanced": 6.9995,
+        "gain": 3.7849,
+        "ratio": 2.1774
+      },
+      "ssim": {
+        "vs_reference": 0.3121,
+        "gain": -0.0774
+      },
+      "psnr_db": 10.3185,
+      "recognition_accuracy": {
+        "raw": 0.1853,
+        "enhanced": 0.01,
+        "improvement": -0.1753
+      },
+      "processing_time_s": 0.0261
+    },
+    {
+      "filename": "Ranjhana_36.jpg",
+      "input_resolution": "70x70",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.1262,
+        "enhanced": 5.1445,
+        "gain": 3.0183,
+        "ratio": 2.4195
+      },
+      "ssim": {
+        "vs_reference": 0.3969,
+        "gain": -0.0127
+      },
+      "psnr_db": 12.0973,
+      "recognition_accuracy": {
+        "raw": 0.1805,
+        "enhanced": 0.02,
+        "improvement": -0.1605
+      },
+      "processing_time_s": 0.0248
+    },
+    {
+      "filename": "Ranjhana_50.jpg",
+      "input_resolution": "66x66",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.1131,
+        "enhanced": 4.8286,
+        "gain": 2.7155,
+        "ratio": 2.2851
+      },
+      "ssim": {
+        "vs_reference": 0.3608,
+        "gain": -0.0332
+      },
+      "psnr_db": 11.5543,
+      "recognition_accuracy": {
+        "raw": 0.163,
+        "enhanced": 0.0448,
+        "improvement": -0.1182
+      },
+      "processing_time_s": 0.0233
+    },
+    {
+      "filename": "Ranjhana_51.jpg",
+      "input_resolution": "69x69",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.329,
+        "enhanced": 4.7539,
+        "gain": 2.4249,
+        "ratio": 2.0412
+      },
+      "ssim": {
+        "vs_reference": 0.3569,
+        "gain": -0.1292
+      },
+      "psnr_db": 11.9144,
+      "recognition_accuracy": {
+        "raw": 0.1453,
+        "enhanced": 0.0489,
+        "improvement": -0.0964
+      },
+      "processing_time_s": 0.0237
+    },
+    {
+      "filename": "Ranjhana_68.jpg",
+      "input_resolution": "66x66",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.0972,
+        "enhanced": 4.2393,
+        "gain": 2.1421,
+        "ratio": 2.0214
+      },
+      "ssim": {
+        "vs_reference": 0.3647,
+        "gain": -0.0356
+      },
+      "psnr_db": 11.7744,
+      "recognition_accuracy": {
+        "raw": 0.1608,
+        "enhanced": 0.0147,
+        "improvement": -0.1461
+      },
+      "processing_time_s": 0.0223
+    },
+    {
+      "filename": "Ranjhana_74.jpg",
+      "input_resolution": "74x74",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.1278,
+        "enhanced": 6.934,
+        "gain": 3.8062,
+        "ratio": 2.2169
+      },
+      "ssim": {
+        "vs_reference": 0.3083,
+        "gain": -0.0816
+      },
+      "psnr_db": 10.4222,
+      "recognition_accuracy": {
+        "raw": 0.1549,
+        "enhanced": 0.0097,
+        "improvement": -0.1452
+      },
+      "processing_time_s": 0.0279
+    },
+    {
+      "filename": "Ranjhana_8.jpg",
+      "input_resolution": "68x68",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.0866,
+        "enhanced": 4.9234,
+        "gain": 2.8367,
+        "ratio": 2.3595
+      },
+      "ssim": {
+        "vs_reference": 0.3813,
+        "gain": -0.0229
+      },
+      "psnr_db": 11.8343,
+      "recognition_accuracy": {
+        "raw": 0.1372,
+        "enhanced": 0.0135,
+        "improvement": -0.1237
+      },
+      "processing_time_s": 0.0236
+    },
+    {
+      "filename": "Sparshita_0.jpg",
+      "input_resolution": "64x64",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.0727,
+        "enhanced": 3.9302,
+        "gain": 1.8575,
+        "ratio": 1.8962
+      },
+      "ssim": {
+        "vs_reference": 0.3811,
+        "gain": -0.1018
+      },
+      "psnr_db": 11.6464,
+      "recognition_accuracy": {
+        "raw": 0.0885,
+        "enhanced": 0.0391,
+        "improvement": -0.0494
+      },
+      "processing_time_s": 0.0225
+    },
+    {
+      "filename": "Sparshita_12.jpg",
+      "input_resolution": "62x62",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.0514,
+        "enhanced": 3.8686,
+        "gain": 1.8171,
+        "ratio": 1.8858
+      },
+      "ssim": {
+        "vs_reference": 0.3865,
+        "gain": -0.0999
+      },
+      "psnr_db": 11.7992,
+      "recognition_accuracy": {
+        "raw": 0.0585,
+        "enhanced": 0.0248,
+        "improvement": -0.0337
+      },
+      "processing_time_s": 0.0211
+    },
+    {
+      "filename": "Sparshita_15.jpg",
+      "input_resolution": "77x77",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.9777,
+        "enhanced": 8.725,
+        "gain": 4.7473,
+        "ratio": 2.1935
+      },
+      "ssim": {
+        "vs_reference": 0.3012,
+        "gain": -0.0556
+      },
+      "psnr_db": 11.1792,
+      "recognition_accuracy": {
+        "raw": 0.227,
+        "enhanced": 0.1699,
+        "improvement": -0.0571
+      },
+      "processing_time_s": 0.0274
+    },
+    {
+      "filename": "Sparshita_24.jpg",
+      "input_resolution": "67x67",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.1743,
+        "enhanced": 4.0192,
+        "gain": 1.8449,
+        "ratio": 1.8485
+      },
+      "ssim": {
+        "vs_reference": 0.3544,
+        "gain": -0.1014
+      },
+      "psnr_db": 11.8661,
+      "recognition_accuracy": {
+        "raw": 0.2023,
+        "enhanced": 0.1806,
+        "improvement": -0.0217
+      },
+      "processing_time_s": 0.0234
+    },
+    {
+      "filename": "Sparshita_26.jpg",
+      "input_resolution": "62x62",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.056,
+        "enhanced": 3.8142,
+        "gain": 1.7582,
+        "ratio": 1.8552
+      },
+      "ssim": {
+        "vs_reference": 0.3834,
+        "gain": -0.0975
+      },
+      "psnr_db": 11.9368,
+      "recognition_accuracy": {
+        "raw": 0.0546,
+        "enhanced": 0.025,
+        "improvement": -0.0296
+      },
+      "processing_time_s": 0.0222
+    },
+    {
+      "filename": "Sparshita_27.jpg",
+      "input_resolution": "78x78",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.0019,
+        "enhanced": 8.8524,
+        "gain": 4.8504,
+        "ratio": 2.212
+      },
+      "ssim": {
+        "vs_reference": 0.2924,
+        "gain": -0.066
+      },
+      "psnr_db": 11.0538,
+      "recognition_accuracy": {
+        "raw": 0.2323,
+        "enhanced": 0.1696,
+        "improvement": -0.0627
+      },
+      "processing_time_s": 0.027
+    },
+    {
+      "filename": "Sparshita_3.jpg",
+      "input_resolution": "78x78",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.065,
+        "enhanced": 8.7967,
+        "gain": 4.7317,
+        "ratio": 2.164
+      },
+      "ssim": {
+        "vs_reference": 0.3051,
+        "gain": -0.0415
+      },
+      "psnr_db": 11.1842,
+      "recognition_accuracy": {
+        "raw": 0.2346,
+        "enhanced": 0.1801,
+        "improvement": -0.0545
+      },
+      "processing_time_s": 0.0272
+    },
+    {
+      "filename": "Sparshita_30.jpg",
+      "input_resolution": "58x75",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.0667,
+        "enhanced": 4.2044,
+        "gain": 2.1377,
+        "ratio": 2.0344
+      },
+      "ssim": {
+        "vs_reference": 0.3012,
+        "gain": -0.1248
+      },
+      "psnr_db": 10.8348,
+      "recognition_accuracy": {
+        "raw": 0.2984,
+        "enhanced": 0.1708,
+        "improvement": -0.1276
+      },
+      "processing_time_s": 0.026
+    },
+    {
+      "filename": "Sparshita_33.jpg",
+      "input_resolution": "129x129",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.1293,
+        "enhanced": 5.2001,
+        "gain": 3.0708,
+        "ratio": 2.4421
+      },
+      "ssim": {
+        "vs_reference": 0.2795,
+        "gain": -0.0082
+      },
+      "psnr_db": 4.9446,
+      "recognition_accuracy": {
+        "raw": 0.0981,
+        "enhanced": 0.1144,
+        "improvement": 0.0163
+      },
+      "processing_time_s": 0.0488
+    },
+    {
+      "filename": "Sparshita_38.jpg",
+      "input_resolution": "69x69",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.2683,
+        "enhanced": 4.4725,
+        "gain": 2.2042,
+        "ratio": 1.9717
+      },
+      "ssim": {
+        "vs_reference": 0.3386,
+        "gain": -0.1109
+      },
+      "psnr_db": 11.4986,
+      "recognition_accuracy": {
+        "raw": 0.214,
+        "enhanced": 0.2043,
+        "improvement": -0.0097
+      },
+      "processing_time_s": 0.0231
+    },
+    {
+      "filename": "Sparshita_39.jpg",
+      "input_resolution": "60x60",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.3416,
+        "enhanced": 4.932,
+        "gain": 2.5904,
+        "ratio": 2.1063
+      },
+      "ssim": {
+        "vs_reference": 0.2577,
+        "gain": -0.1118
+      },
+      "psnr_db": 9.237,
+      "recognition_accuracy": {
+        "raw": 0.1869,
+        "enhanced": 0.2812,
+        "improvement": 0.0943
+      },
+      "processing_time_s": 0.0209
+    },
+    {
+      "filename": "Sparshita_40.jpg",
+      "input_resolution": "85x110",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 9.3695,
+        "enhanced": 28.339,
+        "gain": 18.9695,
+        "ratio": 3.0246
+      },
+      "ssim": {
+        "vs_reference": 0.2173,
+        "gain": -0.0875
+      },
+      "psnr_db": 8.8393,
+      "recognition_accuracy": {
+        "raw": 0.3032,
+        "enhanced": 0.2376,
+        "improvement": -0.0656
+      },
+      "processing_time_s": 0.0366
+    },
+    {
+      "filename": "Sparshita_42.jpg",
+      "input_resolution": "76x76",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.8046,
+        "enhanced": 7.5673,
+        "gain": 3.7627,
+        "ratio": 1.989
+      },
+      "ssim": {
+        "vs_reference": 0.3053,
+        "gain": -0.0561
+      },
+      "psnr_db": 11.1485,
+      "recognition_accuracy": {
+        "raw": 0.2136,
+        "enhanced": 0.1822,
+        "improvement": -0.0314
+      },
+      "processing_time_s": 0.0258
+    },
+    {
+      "filename": "Sparshita_54.jpg",
+      "input_resolution": "59x59",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.3589,
+        "enhanced": 5.5314,
+        "gain": 3.1724,
+        "ratio": 2.3449
+      },
+      "ssim": {
+        "vs_reference": 0.2475,
+        "gain": -0.1227
+      },
+      "psnr_db": 8.8766,
+      "recognition_accuracy": {
+        "raw": 0.1786,
+        "enhanced": 0.3214,
+        "improvement": 0.1428
+      },
+      "processing_time_s": 0.0217
+    },
+    {
+      "filename": "Sparshita_57.jpg",
+      "input_resolution": "62x62",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 1.8977,
+        "enhanced": 3.5075,
+        "gain": 1.6098,
+        "ratio": 1.8483
+      },
+      "ssim": {
+        "vs_reference": 0.3898,
+        "gain": -0.0943
+      },
+      "psnr_db": 12.3936,
+      "recognition_accuracy": {
+        "raw": 0.0731,
+        "enhanced": 0.0359,
+        "improvement": -0.0372
+      },
+      "processing_time_s": 0.023
+    },
+    {
+      "filename": "Sparshita_60.jpg",
+      "input_resolution": "76x76",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 3.8401,
+        "enhanced": 7.5195,
+        "gain": 3.6794,
+        "ratio": 1.9582
+      },
+      "ssim": {
+        "vs_reference": 0.3046,
+        "gain": -0.0567
+      },
+      "psnr_db": 11.2266,
+      "recognition_accuracy": {
+        "raw": 0.2085,
+        "enhanced": 0.1819,
+        "improvement": -0.0266
+      },
+      "processing_time_s": 0.0274
+    },
+    {
+      "filename": "Sparshita_71.jpg",
+      "input_resolution": "54x54",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.1788,
+        "enhanced": 4.1843,
+        "gain": 2.0056,
+        "ratio": 1.9205
+      },
+      "ssim": {
+        "vs_reference": 0.2562,
+        "gain": -0.1109
+      },
+      "psnr_db": 8.837,
+      "recognition_accuracy": {
+        "raw": 0.1879,
+        "enhanced": 0.2989,
+        "improvement": 0.111
+      },
+      "processing_time_s": 0.0214
+    },
+    {
+      "filename": "Sparshita_73.jpg",
+      "input_resolution": "63x63",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 1.9746,
+        "enhanced": 3.6943,
+        "gain": 1.7197,
+        "ratio": 1.8709
+      },
+      "ssim": {
+        "vs_reference": 0.3848,
+        "gain": -0.096
+      },
+      "psnr_db": 12.352,
+      "recognition_accuracy": {
+        "raw": 0.0759,
+        "enhanced": 0.0365,
+        "improvement": -0.0394
+      },
+      "processing_time_s": 0.0225
+    },
+    {
+      "filename": "Sparshita_82.jpg",
+      "input_resolution": "90x90",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 9.3763,
+        "enhanced": 30.5992,
+        "gain": 21.2229,
+        "ratio": 3.2635
+      },
+      "ssim": {
+        "vs_reference": 0.1718,
+        "gain": -0.0803
+      },
+      "psnr_db": 8.2003,
+      "recognition_accuracy": {
+        "raw": 0.2662,
+        "enhanced": 0.2234,
+        "improvement": -0.0428
+      },
+      "processing_time_s": 0.0324
+    },
+    {
+      "filename": "Sparshita_84.jpg",
+      "input_resolution": "64x64",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.2266,
+        "enhanced": 4.2963,
+        "gain": 2.0698,
+        "ratio": 1.9296
+      },
+      "ssim": {
+        "vs_reference": 0.3574,
+        "gain": -0.0756
+      },
+      "psnr_db": 11.0807,
+      "recognition_accuracy": {
+        "raw": 0.1346,
+        "enhanced": 0.1238,
+        "improvement": -0.0108
+      },
+      "processing_time_s": 0.0231
+    },
+    {
+      "filename": "Sparshita_86.jpg",
+      "input_resolution": "62x62",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.5295,
+        "enhanced": 4.6857,
+        "gain": 2.1562,
+        "ratio": 1.8524
+      },
+      "ssim": {
+        "vs_reference": 0.2903,
+        "gain": -0.1079
+      },
+      "psnr_db": 9.8518,
+      "recognition_accuracy": {
+        "raw": 0.2115,
+        "enhanced": 0.2975,
+        "improvement": 0.086
+      },
+      "processing_time_s": 0.0221
+    },
+    {
+      "filename": "Sparshita_88.jpg",
+      "input_resolution": "65x65",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.0453,
+        "enhanced": 3.6882,
+        "gain": 1.6429,
+        "ratio": 1.8033
+      },
+      "ssim": {
+        "vs_reference": 0.4121,
+        "gain": -0.072
+      },
+      "psnr_db": 12.667,
+      "recognition_accuracy": {
+        "raw": 0.0733,
+        "enhanced": 0.0374,
+        "improvement": -0.0359
+      },
+      "processing_time_s": 0.0233
+    },
+    {
+      "filename": "Sparshita_9.jpg",
+      "input_resolution": "58x58",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.3862,
+        "enhanced": 6.0973,
+        "gain": 3.7111,
+        "ratio": 2.5552
+      },
+      "ssim": {
+        "vs_reference": 0.2561,
+        "gain": -0.1287
+      },
+      "psnr_db": 8.6312,
+      "recognition_accuracy": {
+        "raw": 0.1494,
+        "enhanced": 0.2236,
+        "improvement": 0.0742
+      },
+      "processing_time_s": 0.0224
+    },
+    {
+      "filename": "Sparshita_91.jpg",
+      "input_resolution": "68x68",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.4688,
+        "enhanced": 5.414,
+        "gain": 2.9452,
+        "ratio": 2.1929
+      },
+      "ssim": {
+        "vs_reference": 0.3196,
+        "gain": -0.0609
+      },
+      "psnr_db": 10.3876,
+      "recognition_accuracy": {
+        "raw": 0.3199,
+        "enhanced": 0.1393,
+        "improvement": -0.1806
+      },
+      "processing_time_s": 0.0238
+    },
+    {
+      "filename": "Sparshita_93.jpg",
+      "input_resolution": "78x78",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 4.099,
+        "enhanced": 9.0864,
+        "gain": 4.9874,
+        "ratio": 2.2168
+      },
+      "ssim": {
+        "vs_reference": 0.2945,
+        "gain": -0.0616
+      },
+      "psnr_db": 11.1908,
+      "recognition_accuracy": {
+        "raw": 0.2203,
+        "enhanced": 0.1867,
+        "improvement": -0.0336
+      },
+      "processing_time_s": 0.0279
+    },
+    {
+      "filename": "Sparshita_99.jpg",
+      "input_resolution": "67x67",
+      "output_resolution": "240x240",
+      "sharpness": {
+        "raw": 2.562,
+        "enhanced": 5.1264,
+        "gain": 2.5643,
+        "ratio": 2.0009
+      },
+      "ssim": {
+        "vs_reference": 0.3472,
+        "gain": -0.0671
+      },
+      "psnr_db": 11.061,
+      "recognition_accuracy": {
+        "raw": 0.2077,
+        "enhanced": 0.1629,
+        "improvement": -0.0448
+      },
+      "processing_time_s": 0.0229
+    }
+  ]
+}
