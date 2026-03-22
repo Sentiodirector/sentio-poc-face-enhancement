@@ -1,0 +1,12 @@
+venv/
+venv312/
+__pycache__/
+*.pyc
+.DS_Store
+Video_1/
+Profiles_1/
+*.bak.py
+test_identity.py
+write_solution.py
+face_enhancement.py
+face_enhancement.json
