@@ -1,0 +1,17 @@
+#data
+Profiles_1
+
+#folder
+reference_identities
+raw_faces
+
+#files
+patch_frm.py
+Class_8_cctv_video_1.mov
+#environment
+venv
+
+#libs
+dlib-19.24.99-cp312-cp312-win_amd64.whl
+
+
