@@ -1,0 +1,358 @@
+{
+  "source": "p4_face_enhancement",
+  "total_faces_processed": 20,
+  "processing_time_sec": 0.61,
+  "pipeline_stages_applied": [
+    "denoise",
+    "clahe",
+    "upscale_multistep",
+    "zone_sharpen"
+  ],
+  "recognition_accuracy_before_pct": 0.0,
+  "recognition_accuracy_after_pct": 0.0,
+  "avg_sharpness_before": 145.4,
+  "avg_sharpness_after": 19.66,
+  "avg_ssim_improvement": 0.9473,
+  "per_face": [
+    {
+      "filename": "face_0000.jpg",
+      "original_size_px": [
+        93,
+        93
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 336.54,
+      "sharpness_after": 11.52,
+      "ssim_improvement": 0.9949,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0001.jpg",
+      "original_size_px": [
+        125,
+        125
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 119.27,
+      "sharpness_after": 12.8,
+      "ssim_improvement": 0.9966,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0002.jpg",
+      "original_size_px": [
+        104,
+        104
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 93.2,
+      "sharpness_after": 5.89,
+      "ssim_improvement": 0.9964,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0003.jpg",
+      "original_size_px": [
+        119,
+        119
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 126.85,
+      "sharpness_after": 10.27,
+      "ssim_improvement": 0.9967,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0004.jpg",
+      "original_size_px": [
+        98,
+        98
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 216.25,
+      "sharpness_after": 8.17,
+      "ssim_improvement": 0.9959,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0005.jpg",
+      "original_size_px": [
+        103,
+        103
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 111.37,
+      "sharpness_after": 6.19,
+      "ssim_improvement": 0.9966,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0006.jpg",
+      "original_size_px": [
+        109,
+        109
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 148.83,
+      "sharpness_after": 9.92,
+      "ssim_improvement": 0.996,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0007.jpg",
+      "original_size_px": [
+        122,
+        122
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 82.47,
+      "sharpness_after": 8.69,
+      "ssim_improvement": 0.9966,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0008.jpg",
+      "original_size_px": [
+        121,
+        121
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 95.83,
+      "sharpness_after": 9.37,
+      "ssim_improvement": 0.9967,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0009.jpg",
+      "original_size_px": [
+        176,
+        176
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 183.16,
+      "sharpness_after": 60.55,
+      "ssim_improvement": 0.997,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0010.jpg",
+      "original_size_px": [
+        95,
+        95
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 310.33,
+      "sharpness_after": 11.68,
+      "ssim_improvement": 0.9952,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0011.jpg",
+      "original_size_px": [
+        94,
+        94
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 51.37,
+      "sharpness_after": 21.36,
+      "ssim_improvement": 0.7232,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0012.jpg",
+      "original_size_px": [
+        102,
+        102
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 176.12,
+      "sharpness_after": 9.02,
+      "ssim_improvement": 0.9961,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0013.jpg",
+      "original_size_px": [
+        115,
+        115
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 88.25,
+      "sharpness_after": 7.57,
+      "ssim_improvement": 0.9969,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0014.jpg",
+      "original_size_px": [
+        120,
+        120
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 86.67,
+      "sharpness_after": 8.38,
+      "ssim_improvement": 0.9967,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0015.jpg",
+      "original_size_px": [
+        111,
+        111
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 154.05,
+      "sharpness_after": 10.71,
+      "ssim_improvement": 0.996,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0016.jpg",
+      "original_size_px": [
+        122,
+        122
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 78.9,
+      "sharpness_after": 66.03,
+      "ssim_improvement": 0.621,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0017.jpg",
+      "original_size_px": [
+        118,
+        118
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 55.68,
+      "sharpness_after": 44.12,
+      "ssim_improvement": 0.6641,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0018.jpg",
+      "original_size_px": [
+        98,
+        98
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 116.57,
+      "sharpness_after": 5.52,
+      "ssim_improvement": 0.9963,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    },
+    {
+      "filename": "face_0019.jpg",
+      "original_size_px": [
+        161,
+        161
+      ],
+      "enhanced_size_px": [
+        240,
+        240
+      ],
+      "sharpness_before": 276.3,
+      "sharpness_after": 65.39,
+      "ssim_improvement": 0.9964,
+      "match_before": false,
+      "match_after": false,
+      "matched_identity": null
+    }
+  ]
+}

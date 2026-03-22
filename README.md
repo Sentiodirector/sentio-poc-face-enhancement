@@ -2,7 +2,7 @@
 **Sentio Mind · POC Assignment · Project 4**
 
 GitHub: https://github.com/Sentiodirector/sentio-poc-face-enhancement.git
-Branch: FirstName_LastName_RollNumber
+Branch: Aryan_Pratik_cs22b1010
 
 ---
 
