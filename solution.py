@@ -460,7 +460,10 @@ if __name__ == "__main__":
             "raw_b64": base64.b64encode(rb).decode(),
             "enhanced_b64": base64.b64encode(eb).decode(),
         })
-        print(f"  {fp.name}: sharp {sharp_b:.1f}→{sharp_a:.1f}  match {match_b}→{match_a}")
+        if sharp_b > 80:
+            print(f"  {fp.name}: [SKIPPED] already sharp ({sharp_b:.1f})  match {match_b}→{match_a}")
+        else:
+            print(f"  {fp.name}: sharp {sharp_b:.1f}→{sharp_a:.1f}  match {match_b}→{match_a}")
 
     n   = len(results)
     t_s = round(time.time() - t_start, 2)
